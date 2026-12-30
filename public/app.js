@@ -15,7 +15,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const main = $("#main");
   let leads = [], stages = {}, counts = {}, loaded = false, tab = "notes";
-  const filter = { q: "", stage: "", phone: false };
+  const filter = { q: "", stage: "", kind: "", sort: "first", phone: false, open: false };
 
   const el = (tag, props = {}, ...kids) => {
     const n = document.createElement(tag);
@@ -55,13 +55,19 @@
   const andList = (a) => (a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]);
   const opener = (l) => {
     if (l.opener) return l.opener;
-    const NEED = { Website: "a website", "Business Profile": "your Google Business Profile", "More customers": "getting more customers", Marketing: "marketing", "Social media": "social media" };
+    const NEED = { Website: "your website", "Business Profile": "your Google Business Profile", "More customers": "getting more customers", Marketing: "marketing", "Social media": "social media" };
     const needs = andList((l.needs || []).map((n) => NEED[n] || n));
     const forWhat = l.role ? ` for ${/^[aeiou]/i.test(l.role) ? "an" : "a"} ${l.role}` : needs ? ` asking for help with ${needs}` : "";
     if (!l.source) return "Hi, are you still looking for help with your marketing?";
     return `Hi, we saw your ${l.role ? "job post" : "post"} on ${l.source}${forWhat}. Are you still looking?`;
   };
-  const order = (a, b) => !!dial(b.phone) - !!dial(a.phone) || !!b.open - !!a.open || String(b.date).localeCompare(String(a.date));
+  // Owners asking for the service itself come before companies hiring for a marketing job.
+  const hiring = (l) => !!l.role;
+  const newest = (a, b) => String(b.date).localeCompare(String(a.date));
+  const SORTS = {
+    first: (a, b) => !!dial(b.phone) - !!dial(a.phone) || hiring(a) - hiring(b) || !!b.open - !!a.open || newest(a, b),
+    newest,
+  };
   const callLink = (l) => (dial(l.phone) ? el("a", { class: "call", href: dial(l.phone), "aria-label": `Call ${l.title} at ${l.phone}` }, "Call " + l.phone) : null);
 
   function stagePicker(l) {
@@ -91,6 +97,7 @@
       el("div", {},
         el("h3", {}, el("a", { href, "data-link": true }, l.title)),
         el("p", { class: "meta" }, [l.source && "Posted on " + l.source, l.posted, l.status].filter(Boolean).join(" · ") || "Added by your team"),
+        !l.added && el("p", { class: "tags" }, el("span", {}, hiring(l) ? "Hiring for a job" : "Asking for the service"), l.open && el("span", { class: "open" }, "Still open")),
         l.ask && el("p", { class: "ask" }, l.ask)),
       el("div", { class: "acts" },
         call || el("p", { class: "none" }, "No published number"),
@@ -104,19 +111,31 @@
     const list = el("ul", { class: "list" }), count = el("p", { class: "quiet", role: "status" });
     const fill = () => {
       const q = filter.q.toLowerCase();
-      const rows = leads.filter((l) => (t ? l.trade === trade : dial(l.phone)) && (!filter.stage || stageOf(l) === filter.stage) && (!t || !filter.phone || dial(l.phone)) && (!q || [l.title, l.ask, (l.needs || []).join(" ")].join(" ").toLowerCase().includes(q))).sort(order);
+      const rows = leads.filter((l) => (t ? l.trade === trade : dial(l.phone)) && (!filter.stage || stageOf(l) === filter.stage) && (!t || !filter.phone || dial(l.phone)) && (!filter.open || l.open) && (!filter.kind || (filter.kind === "hiring") === hiring(l)) && (!q || [l.title, l.ask, (l.needs || []).join(" ")].join(" ").toLowerCase().includes(q))).sort(SORTS[filter.sort]);
       list.replaceChildren(...rows.map(row));
       count.textContent = rows.length === 1 ? "1 lead" : rows.length + " leads";
     };
     const search = el("input", { type: "search", placeholder: "Search by name, place or service", "aria-label": "Search leads", oninput: () => { filter.q = search.value; fill(); } });
     search.value = filter.q;
-    const stage = el("select", { "aria-label": "Show one stage", onchange: () => { filter.stage = stage.value; fill(); } }, el("option", { value: "" }, "All stages"), STAGES.map((s) => el("option", { value: s, selected: s === filter.stage }, s)));
-    const phone = t && el("button", { class: "btn", type: "button", "aria-pressed": String(filter.phone), onclick: () => { filter.phone = !filter.phone; phone.setAttribute("aria-pressed", String(filter.phone)); fill(); } }, "With a number");
+    const pick = (key, label, options) => {
+      const s = el("select", { "aria-label": label, onchange: () => { filter[key] = s.value; fill(); } }, options.map(([v, words]) => el("option", { value: v, selected: v === filter[key] }, words)));
+      return s;
+    };
+    const toggle = (key, words) => {
+      const b = el("button", { class: "btn", type: "button", "aria-pressed": String(filter[key]), onclick: () => { filter[key] = !filter[key]; b.setAttribute("aria-pressed", String(filter[key])); fill(); } }, words);
+      return b;
+    };
+    const controls = el("div", { class: "controls" },
+      pick("sort", "Sort leads", [["first", "Call first"], ["newest", "Newest first"]]),
+      pick("kind", "Asking or hiring", [["", "All kinds"], ["asking", "Asking only"], ["hiring", "Hiring only"]]),
+      pick("stage", "Show one stage", [["", "All stages"], ...STAGES.map((x) => [x, x])]),
+      toggle("open", "Still open"),
+      t && toggle("phone", "With a number"));
     main.replaceChildren(...[
       el("h1", {}, t ? t.name : "Ready to call"),
       t ? el("div", { class: "rule" + (t.no ? " no" : "") }, el("b", {}, t.rule[0]), t.rule[1] + " ", out(t.url, "Google's page"))
         : el("p", { class: "quiet", style: "margin-top:8px;max-width:62ch" }, "Every lead with a published business number, from all industries. Pick an industry above to see the rest."),
-      el("div", { class: "tools" }, search, el("div", { class: "pair" }, stage, phone)), count, el("div", { style: "height:8px" }), list].filter(Boolean));
+      el("div", { class: "tools" }, search, controls), count, el("div", { style: "height:8px" }), list].filter(Boolean));
     fill();
   }
 
@@ -135,6 +154,7 @@
           el("div", { class: "say" }, el("small", {}, "Opening line"), opener(l)),
           el("dl", {},
             pair("What they asked for", l.ask),
+            pair("Kind of lead", !l.added && (hiring(l) ? "Hiring for a marketing job" : "Asking for the service")),
             pair("Services", (l.needs || []).join(", ")),
             pair("Where they posted", l.source),
             pair("When", l.posted),

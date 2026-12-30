@@ -115,8 +115,8 @@ export default [
   "id": "hvac-key-heating-alton",
   "trade": "hvac",
   "title": "Key Heating & Cooling, Alton, New Hampshire",
-  "phone": "",
-  "phoneUrl": "",
+  "phone": "(833) 258-8811",
+  "phoneUrl": "https://www.keyhvac.com/",
   "needs": [
    "Website",
    "Business Profile",
@@ -499,8 +499,8 @@ export default [
   "id": "electrical-allied-walker",
   "trade": "electrical",
   "title": "Allied Electric Inc, Walker, Michigan",
-  "phone": "",
-  "phoneUrl": "",
+  "phone": "(616) 791-1164",
+  "phoneUrl": "https://alliedelectricinc.com/",
   "needs": [
    "Website",
    "Marketing"
@@ -686,8 +686,8 @@ export default [
   "id": "openbox-roofing-indianapolis-in",
   "trade": "roofing",
   "title": "OpenBox Roofing & Restoration, Indianapolis, Indiana",
-  "phone": "",
-  "phoneUrl": "",
+  "phone": "(317) 619-9001",
+  "phoneUrl": "https://www.openboxroofing.com/",
   "needs": [
    "Website",
    "Marketing"
@@ -877,8 +877,8 @@ export default [
   "id": "bb-builders-pro-bellevue-wa",
   "trade": "remodeling",
   "title": "BB-Builders Pro, Bellevue, Washington",
-  "phone": "",
-  "phoneUrl": "",
+  "phone": "(206) 851-4233",
+  "phoneUrl": "https://bb-builders.pro/",
   "needs": [
    "Google Ads",
    "Marketing"
@@ -2475,8 +2475,8 @@ export default [
   "id": "compuclinic-provo",
   "trade": "repair",
   "title": "CompuClinic Computer Repair, Provo, Utah",
-  "phone": "",
-  "phoneUrl": "",
+  "phone": "(801) 377-1064",
+  "phoneUrl": "https://prod.bbb.org/us/ut/provo/category/computer-repair",
   "needs": [
    "Google Ads",
    "Website"
@@ -2702,6 +2702,1497 @@ export default [
   "open": false,
   "date": "2025-09",
   "url": "https://www.technibble.com/forums/threads/moved-to-new-location-google-ads-wont-run-need-ideas.92828/",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-roofing-new-jersey-dec24",
+  "trade": "roofing",
+  "title": "Roofing and exterior contractor, New Jersey",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google suspended their profile on December 24 and their Maps visibility vanished overnight. They want help getting the appeal reviewed and the listing back.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 25, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-25",
+  "url": "https://support.google.com/business/thread/482793449/nj-roofing-contractor-suspended-dec-24-by-automated-moderation-appeal-under-review?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-cal-bay-roofing",
+  "trade": "roofing",
+  "title": "Cal-Bay Roofing Inc., California (city not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google keeps rejecting their verification videos and they cannot reach a person at support. They want help getting the profile verified.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 30, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-30",
+  "url": "https://support.google.com/business/thread/483306783/repeated-video-verification-rejections-%E2%80%93-request-for-escalation?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-total-repair-now-austin",
+  "trade": "hvac",
+  "title": "Total Repair Now, Austin, Texas",
+  "phone": "(737) 530-3453",
+  "phoneUrl": "https://totalrepairnow.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their HVAC profile lost its verified status in December and about 28 reviews stopped showing. They want the profile live again and their two listings merged.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 30, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-30",
+  "url": "https://support.google.com/business/thread/483292170/reviews-restored-by-google-still-not-visible-profile-lost-verified-status?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-climate-coaches-davison",
+  "trade": "hvac",
+  "title": "Climate Coaches, Davison, Michigan",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google rejected their verification video and gives them no live call option. They want help getting their HVAC profile verified.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 30, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-30",
+  "url": "https://support.google.com/business/thread/483305001/service-area-hvac-business-video-verification-rejected-no-live-call-option?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-perfect-door-renovations-arkansas",
+  "trade": "remodeling",
+  "title": "Perfect Door Renovations, Central Arkansas",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their renovation and real estate profiles are both suspended and two appeals were denied. They want help lifting the restriction on the account.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 30, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-12-30",
+  "url": "https://support.google.com/business/thread/483304551/account-level-restriction-two-appeals-denied-%E2%80%94-requesting-manual-escalation?hl=en",
+  "checked": "December 30, 2026",
+  "note": "The only number found belongs to a related real estate company, so it was left out."
+ },
+ {
+  "id": "google-sury-plumbing-needville",
+  "trade": "plumbing",
+  "title": "Sury Plumbing LLC, Needville, Texas",
+  "phone": "(281) 602-7226",
+  "phoneUrl": "https://suryplumbing.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "They open on January 1, 2027 and Google has rejected three verification videos. They want the profile verified before the grand opening.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 28, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-28",
+  "url": "https://support.google.com/business/thread/483079337/repeated-video-verification-rejections-and-generic-support-responses-request-for-manual-review?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-plumbers-rooters-pasadena",
+  "trade": "plumbing",
+  "title": "Plumbers & Rooters Inc., Pasadena, California",
+  "phone": "(626) 807-7717",
+  "phoneUrl": "https://www.cslb.ca.gov/1055253",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google Maps shows a $1,000+ price range on their listing that they say is wrong and may scare customers away. They want help getting it removed.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 28, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-28",
+  "url": "https://support.google.com/business/thread/483117475/unable-to-correct-inaccurate-pricing-information-displayed-on-my-business-profile?hl=en",
+  "checked": "December 30, 2026",
+  "note": "The state licence board showed their licence as suspended in October 2026, so check it first."
+ },
+ {
+  "id": "google-j3r-garage-doors-tallahassee",
+  "trade": "garage-door",
+  "title": "J3R Garage Doors and Appliance Repair, Tallahassee, Florida",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "They failed video verification twice and ask what to fix on the profile, website and old Facebook and Yelp listings before trying again.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 30, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-30",
+  "url": "https://support.google.com/business/thread/483280927/garage-door-business-failed-video-verification-twice-what-should-i-fix-before-trying-again?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-emergency-garage-doors-union-city",
+  "trade": "garage-door",
+  "title": "Emergency Garage Doors, Union City, California",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google suspended their profile on December 24 without saying why. They want help finding the problem before they appeal.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 24, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-12-24",
+  "url": "https://support.google.com/business/thread/482643574/business-profile-suspended-without-a-specific-explanation?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-garage-door-shop-california",
+  "trade": "garage-door",
+  "title": "Garage door shop, California (city not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their new branch keeps getting suspended, even minutes after Google reinstated it. They say many of their jobs come from Google and want to know what to fix.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 24, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-12-24",
+  "url": "https://support.google.com/business/thread/482587372/stuck-in-suspension-loop-reinstated-by-support-then-suspended-again-5-minutes-later?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-uga-garage-door-huntley",
+  "trade": "garage-door",
+  "title": "UGA Garage Door Repairs LLC, Huntley, Illinois",
+  "phone": "(240) 437-7571",
+  "phoneUrl": "https://ugagaragedoorrepairsllc.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their profile is suspended and two appeals were denied. They have cleaned up the account and website and still want help getting the listing back.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 8, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-08",
+  "url": "https://support.google.com/business/thread/480645092/second-appeal-denied-account-restricted-case-3-1258000041678-%E2%80%93-product-expert-escalation?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-tjf-electric-willington",
+  "trade": "electrical",
+  "title": "TJF Electric, Willington, Connecticut",
+  "phone": "(860) 847-8047",
+  "phoneUrl": "https://tjfelectric.com/",
+  "needs": [
+   "Business Profile",
+   "Google Ads"
+  ],
+  "ask": "Google suspended their profile on December 24 and the appeal form keeps failing. Their Local Services Ads are down too, and they want both running again.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 28, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-28",
+  "url": "https://support.google.com/business/thread/483145568/appeals-tool-shows-try-again-later-error-cannot-submit-appeal-for-suspended-profile?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-advance-tech-electric-miami",
+  "trade": "electrical",
+  "title": "Advance Tech Electric, Miami-Dade County, Florida",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google asked them to verify again and rejected two videos. They want help keeping the profile and its reviews.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 26, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-26",
+  "url": "https://support.google.com/business/thread/482854738/service-area-electrician-video-verification-keeps-failing-support-only-sends-automatic-replies?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-eternal-exteriors-shippensburg",
+  "trade": "roofing",
+  "title": "Eternal Exteriors LLC, Shippensburg, Pennsylvania",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google keeps denying their verification videos and now offers no other way to verify. They want help getting their roofing and remodeling profile approved.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 22, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-22",
+  "url": "https://support.google.com/business/thread/482419390/service-area-roofing-business-%E2%80%94-video-verification-denied-repeatedly-no-other-methods-offered?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-pinnacle-home-services",
+  "trade": "roofing",
+  "title": "Pinnacle Home Services, serving Arizona, Texas and Indiana",
+  "phone": "(469) 238-2065",
+  "phoneUrl": "https://pinnaclehomeservices.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google lists them as a general contractor and rejects their change to roofing contractor. They want help fixing the category.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 24, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-24",
+  "url": "https://support.google.com/business/thread/482644198/category-edit-not-approved-roofing-and-solar-business-stuck-as-general-contractor?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-roofing-chicago-relocated",
+  "trade": "roofing",
+  "title": "Roofing company, Chicago, Illinois",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "They moved offices and passed a live video check, but Google still has the old address on their profile. They want help getting the new address applied.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 30, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-30",
+  "url": "https://support.google.com/business/thread/483239645/live-video-verification-completed-at-new-business-location-but-previous-address-remains-verified?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-masb-construction-oklahoma-city",
+  "trade": "remodeling",
+  "title": "MASB Construction & Remodeling LLC, Oklahoma City, Oklahoma",
+  "phone": "(405) 361-4293",
+  "phoneUrl": "https://masbconstruction.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Eight customer reviews vanished from their profile and never came back. They asked for help restoring them, and a forum volunteer says Google will not, so new reviews are the way forward.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Nov 25, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-11-25",
+  "url": "https://support.google.com/business/thread/479083199/support-said-8-missing-reviews-were-reinstated-nov-5-but-none-show-3-cases-since-august?hl=en",
+  "checked": "December 30, 2026",
+  "note": "This is only about lost reviews, so ranking or a website may be the better offer."
+ },
+ {
+  "id": "google-d-and-i-construction-pros-la",
+  "trade": "remodeling",
+  "title": "D & I Construction Pros, Los Angeles, California",
+  "phone": "(818) 631-8162",
+  "phoneUrl": "https://www.cslb.ca.gov/1110881",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google told them twice that they are verified, but customers still cannot see their profile. They want help getting it live.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 30, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-30",
+  "url": "https://support.google.com/business/thread/483311801/verification-approved-multiple-times-but-business-profile-is-still-not-publicly-visible?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-mosaic-luxe-boca-raton",
+  "trade": "interior-design",
+  "title": "Mosaic Luxe Interior Design, Boca Raton, Florida",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "They want help removing a one-star rating from someone who was never a client. Their request has been stuck with Google since 2023.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 9, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-09",
+  "url": "https://support.google.com/business/thread/480775494/review-appeal-stuck-in-escalated-status-since-february-2023-%E2%80%93-product-expert-assistance?hl=en",
+  "checked": "December 30, 2026",
+  "note": "This is only about a review, so ranking or a website may be the better offer."
+ },
+ {
+  "id": "google-next-hvac-south-san-francisco",
+  "trade": "hvac",
+  "title": "Next HVAC & Appliance Repair, South San Francisco, California",
+  "phone": "(415) 992-8384",
+  "phoneUrl": "https://nexthvacrepair.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their profile is suspended and two appeals were turned down. They say they have fixed the name and address and want help getting it reviewed again.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Nov 16, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-11-16",
+  "url": "https://support.google.com/business/thread/477891464/suspended-for-deceptive-content-2-appeals-rejected-%E2%80%93-real-licensed-hvac-office-issues-fixed?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-tornado-hvac-los-angeles",
+  "trade": "hvac",
+  "title": "Tornado HVAC, Los Angeles, California",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google made them verify again after two years and 150+ reviews, then rejected both videos. They say it is hurting how many customers they get.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 17, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-17",
+  "url": "https://support.google.com/business/thread/481779232/urgent-established-hvac-business-two-failed-video-verifications-no-verification-options?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-christians-plumbing-lebanon-tn",
+  "trade": "plumbing",
+  "title": "Christian's Plumbing LLC, Lebanon, Tennessee",
+  "phone": "(615) 245-8275",
+  "phoneUrl": "https://www.justcallchristians.com/contact",
+  "needs": [
+   "SEO",
+   "Business Profile"
+  ],
+  "ask": "They moved from New York to Tennessee but still rank in New York and not in Lebanon, Mt. Juliet or Gallatin. They want to show up in local plumbing searches.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 23, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-23",
+  "url": "https://support.google.com/business/thread/482518627/christian%E2%80%99s-plumbing-still-ranking-in-ny-after-permanent-relocation-to-lebanon-tn?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-sunderland-electric-new-haven",
+  "trade": "electrical",
+  "title": "Sunderland Electric, New Haven, Connecticut",
+  "phone": "(203) 936-9585",
+  "phoneUrl": "https://sunderlandelectric.com/contact-us/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "They say two one-star reviews on their profile came from people who were never customers. They want help getting them taken down.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 23, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-23",
+  "url": "https://support.google.com/business/thread/482487021/two-fake-1-star-reviews-stuck-in-decision-pending-support-case-closed-with-no-decision?hl=en",
+  "checked": "December 30, 2026",
+  "note": "This is only about reviews, so ranking or a website may be the better offer."
+ },
+ {
+  "id": "google-powell-sons-roofing-mayo",
+  "trade": "roofing",
+  "title": "Powell & Sons Roofing, Inc., Mayo, Florida",
+  "phone": "(386) 294-1755",
+  "phoneUrl": "https://bbb.org/us/fl/mayo/category/roofing-contractors",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Four bad reviews on their profile were meant for a different company with a similar name. They have asked Google for years and want help removing them.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 28, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-12-28",
+  "url": "https://support.google.com/business/thread/483088971/4-off-topic-reviews-meant-for-a-different-company-have-been-stuck-on-escalated-for-years?hl=en",
+  "checked": "December 30, 2026",
+  "note": "This is only about reviews, so ranking or a website may be the better offer."
+ },
+ {
+  "id": "google-newagain-phone-repair-salisbury",
+  "trade": "repair",
+  "title": "newAGAIN Phone Repair, Salisbury, North Carolina",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google blocked every post on their Salisbury profile in November. Posts work again, but in their last update Google was still rejecting their holiday hours, and they want the restriction lifted.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Nov 5, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-11-05",
+  "url": "https://support.google.com/business/thread/476608330?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-wireless-depot-san-antonio",
+  "trade": "repair",
+  "title": "Wireless Depot Cell Phone Repair, San Antonio, Texas",
+  "phone": "(210) 928-8000",
+  "phoneUrl": "https://www.wirelessdepotsa.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google rejects every post they put on their profile, even plain text ones. They want help finding the cause and getting posts working again.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Nov 2, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-11-02",
+  "url": "https://support.google.com/business/thread/476019025?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-rams-computer-repair-harlingen",
+  "trade": "repair",
+  "title": "Ram's Computer Repair, Harlingen, Texas",
+  "phone": "(956) 244-5094",
+  "phoneUrl": "https://www.yellowpages.com/harlingen-tx/mip/rams-computer-repair-504960538",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "They moved and lost their verified status, and Google now offers only video verification. They want the profile verified again without losing its history and reviews.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Nov 19, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-11-19",
+  "url": "https://support.google.com/business/thread/478266782?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-mnm-computer-repair-warr-acres",
+  "trade": "repair",
+  "title": "MnM Computer Repair LLC, Warr Acres, Oklahoma",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile",
+   "SEO"
+  ],
+  "ask": "Google took down their profile, then rejected their verification video. They used to come up first for computer repair near me and now get no calls. They said they can't afford to pay anyone right now.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Oct 22, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-10-22",
+  "url": "https://support.google.com/business/thread/474016711?hl=en",
+  "checked": "December 30, 2026",
+  "note": "They said they can't afford to pay anyone right now."
+ },
+ {
+  "id": "google-mits-sfl-hollywood",
+  "trade": "repair",
+  "title": "MITS SFL, Corp, IT and computer support, Hollywood, Florida",
+  "phone": "(754) 203-4594",
+  "phoneUrl": "https://mitssfl.net/support/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their old profile was suspended and two appeals were denied. They removed it and planned to set up a new one under their legal name.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Oct 16, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-10-16",
+  "url": "https://support.google.com/business/thread/473186629?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-dunham-computer-services-glennville",
+  "trade": "repair",
+  "title": "Dunham Computer Services, Glennville, Georgia",
+  "phone": "(912) 455-2207",
+  "phoneUrl": "https://dunhamcomputers.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google has disabled their profile twice without saying which rule was broken, and the appeal was denied. They want to know what to fix.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Sep 13, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-09-13",
+  "url": "https://support.google.com/business/thread/467003396?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-db-heating-ogden",
+  "trade": "hvac",
+  "title": "DB Heating & Air Conditioning, Ogden, Utah",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their profile has been suspended since September 2025 and the appeal was denied. They want a person at Google to review it and put it back.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 27, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-27",
+  "url": "https://support.google.com/business/thread/483050382?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-rapid-air-services-apex",
+  "trade": "hvac",
+  "title": "Rapid Air Services LLC, Apex, North Carolina",
+  "phone": "(919) 986-7597",
+  "phoneUrl": "https://callrapidair.com/contact",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google shows two listings for their business, and one is empty. They want the duplicate merged without losing their reviews.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 24, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-24",
+  "url": "https://support.google.com/business/thread/482734794?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-high-country-hvac-johnstown",
+  "trade": "hvac",
+  "title": "High Country HVAC & Refrigeration, Johnstown, Colorado",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google rejected their verification video and still shows their home address on Maps. They say they deleted the profile on December 22 and the listing is still up.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 19, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-12-19",
+  "url": "https://support.google.com/business/thread/481952770?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-true-care-air-fort-myers",
+  "trade": "hvac",
+  "title": "True Care Air LLC, Fort Myers, Florida",
+  "phone": "(239) 810-2500",
+  "phoneUrl": "https://truecareair.com/policies/contact-information",
+  "needs": [
+   "SEO",
+   "Business Profile"
+  ],
+  "ask": "They are verified with 58 reviews but barely show up on Google Maps for AC repair. Competitors with fewer reviews rank above them and they want to know why.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Nov 20, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-11-20",
+  "url": "https://support.google.com/business/thread/478460972?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-plumbwright-littleton",
+  "trade": "plumbing",
+  "title": "PlumbWright Plumbing & Gas, LLC, Littleton, Colorado",
+  "phone": "(720) 982-8881",
+  "phoneUrl": "https://plumbwrightplumbing.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google suspended their profile on December 24 without a clear reason. They have 40 five-star reviews and want help with the appeal.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 24, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-24",
+  "url": "https://support.google.com/business/thread/482596541?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-the-plumbing-team-rockford",
+  "trade": "plumbing",
+  "title": "The Plumbing Team, LLC, Cherry Valley and Rockford, Illinois",
+  "phone": "(815) 670-3519",
+  "phoneUrl": "https://www.the-plumbing-team.com/",
+  "needs": [
+   "Business Profile",
+   "Google Ads"
+  ],
+  "ask": "Google will not finish verifying their profile, and that is blocking their Local Services Ads. They also want an old duplicate listing removed.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 21, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-21",
+  "url": "https://support.google.com/business/thread/482255141?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-uselman-plumbing-cottage-grove",
+  "trade": "plumbing",
+  "title": "Uselman Plumbing, Cottage Grove, Wisconsin",
+  "phone": "(608) 839-3161",
+  "phoneUrl": "https://www.yellowpages.com/sun-prairie-wi/uselman-plumbing",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "They have tried for about four years to get their original profile verified, and Google keeps creating new listings instead. They want the original one back with its reviews.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 17, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-12-17",
+  "url": "https://support.google.com/business/thread/481738070?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-core-root-services-osseo",
+  "trade": "remodeling",
+  "title": "Core Root Services LLC, Osseo, Wisconsin",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google restricted their account and denied two appeals without saying what was wrong. The cleaning, repair and remodeling business wants its profile back.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 29, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-29",
+  "url": "https://support.google.com/business/thread/483191911?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-nw-pro-remodeling-weatherford",
+  "trade": "remodeling",
+  "title": "NW Pro Remodeling, Weatherford, Texas",
+  "phone": "(817) 757-6755",
+  "phoneUrl": "https://www.nwproremodeling.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "They moved from Oregon to Texas and Google still shows the old address after more than a month. They say it is costing them local customers.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 15, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-15",
+  "url": "https://support.google.com/business/thread/481499470?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-mma-construction-fresh-meadows",
+  "trade": "remodeling",
+  "title": "MMA Construction & Remodeling, Fresh Meadows, New York",
+  "phone": "(516) 212-9311",
+  "phoneUrl": "https://mmaconstructionny.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google rejected two verification videos that showed their office, sign and licence. They want a live video check or a person to review it.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 14, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-12-14",
+  "url": "https://support.google.com/business/thread/481329241?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-robins-construction-austin",
+  "trade": "remodeling",
+  "title": "Robins Construction & Remodeling, LLC, Austin, Texas",
+  "phone": "(512) 909-9050",
+  "phoneUrl": "https://robinsconstruction.net/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google suspended their profile twice for deceptive content. They filed their last appeal on December 16 and were waiting for an answer.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 7, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-12-07",
+  "url": "https://support.google.com/business/thread/480526660?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-roofing-cedar-park",
+  "trade": "roofing",
+  "title": "Roofing company, Cedar Park, Texas",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "The profile with their 55 reviews is marked as a duplicate and shows the wrong address. They want the address fixed and the profile verified.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 24, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-12-24",
+  "url": "https://support.google.com/business/thread/482635500?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-p-and-m-development-beckley",
+  "trade": "roofing",
+  "title": "P. & M. Development Inc., Beckley, West Virginia",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google suspended their profile on November 27 and turned down two appeals. The roofing and remodeling contractor wants to know what is blocking it.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 4, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-04",
+  "url": "https://support.google.com/business/thread/480214402?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-top-choice-roofers-delaware",
+  "trade": "roofing",
+  "title": "Top Choice Roofers, Delaware, Ohio",
+  "phone": "(740) 988-0527",
+  "phoneUrl": "https://topchoiceroofers.com/contact",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their profile has been suspended since October 14 and they were still waiting on their appeal in mid December. They want help getting a decision.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 1, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-01",
+  "url": "https://support.google.com/business/thread/479805001?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-paragon-exteriors-toms-river",
+  "trade": "roofing",
+  "title": "Paragon Exteriors LLC, Toms River, New Jersey",
+  "phone": "(848) 633-6440",
+  "phoneUrl": "https://www.paragonexteriorsnj.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google suspended both of their listings on November 13 and restricted the owner's account. They want to keep the original listing and find out what to correct.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Nov 23, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-11-23",
+  "url": "https://support.google.com/business/thread/478852406?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-ed-electrical-solutions-chicago",
+  "trade": "electrical",
+  "title": "Ed Electrical Solutions LLC, Chicago, Illinois",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google says there are no more ways to verify their profile and the support form fails. They have their licence and insurance ready and want it verified.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 11, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-12-11",
+  "url": "https://support.google.com/business/thread/480952842?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-cyprus-electric-apache-junction",
+  "trade": "electrical",
+  "title": "Cyprus Electric LLC, Apache Junction, Arizona",
+  "phone": "(480) 450-9016",
+  "phoneUrl": "https://cypruselectricaz.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google's video verification restarts every time they finish recording. They want another way to verify the profile.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Nov 4, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-11-04",
+  "url": "https://support.google.com/business/thread/476444383?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-rayo-electrical-port-st-lucie",
+  "trade": "electrical",
+  "title": "Rayo Electrical Services, LLC, Port St. Lucie, Florida",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "SEO",
+   "Business Profile"
+  ],
+  "ask": "They are verified but do not show up when people search for an electrician in Port St. Lucie. They want to know what is holding the profile back.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Oct 26, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-10-26",
+  "url": "https://support.google.com/business/thread/474743562?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-yt-garage-door-yorktown-heights",
+  "trade": "garage-door",
+  "title": "YT Garage Door Repair, Yorktown Heights, New York",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Nineteen reviews vanished from their profile without notice. They want help getting them back.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 23, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-12-23",
+  "url": "https://support.google.com/business/thread/482450501?hl=en",
+  "checked": "December 30, 2026",
+  "note": "This is only about lost reviews, so ranking or a website may be the better offer."
+ },
+ {
+  "id": "google-1st-class-garage-door-south-jersey",
+  "trade": "garage-door",
+  "title": "1st Class Garage Door Repair LLC, Camden County, New Jersey",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their profile is suspended and restricted, and they say it is hurting the business. They said they will take any help they can get.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 22, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-22",
+  "url": "https://support.google.com/business/thread/482327154?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-midwest-garage-door-omaha",
+  "trade": "garage-door",
+  "title": "Midwest Garage Door, Omaha, Nebraska",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google suspended their profile and denied two appeals. In December they were still locked out and asking what to do next.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Sep 18, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-09-18",
+  "url": "https://support.google.com/business/thread/468475885?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-neuba-design-los-angeles",
+  "trade": "interior-design",
+  "title": "Neuba Design, Los Angeles South Bay, California",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile",
+   "SEO"
+  ],
+  "ask": "Their interior design business shows up in Google Search but not on Google Maps, even by name. They want help finding out why.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Oct 19, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-10-19",
+  "url": "https://support.google.com/business/thread/473685026?hl=en",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-roofing-burbank",
+  "trade": "roofing",
+  "title": "Roofing company, Burbank, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website",
+   "SEO"
+  ],
+  "ask": "Wants a five to seven page website for a local roofing company that brings in quote requests, with basic SEO and form tracking.",
+  "source": "Freelancer.com",
+  "posted": "Posted about October 2026",
+  "budget": "Budget $30 to $250",
+  "status": "Awarded",
+  "open": false,
+  "date": "2026-10",
+  "url": "https://www.freelancer.com/projects/web-design/Lead-Generating-Roofing-Website-40780412",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-roofing-el-paso-citations",
+  "trade": "roofing",
+  "title": "Roofing company, El Paso, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "SEO",
+   "Business Profile"
+  ],
+  "ask": "Wants the business listed correctly on local directories, map sites and roofing listing sites, with a report of every listing.",
+  "source": "Freelancer.com",
+  "posted": "Posted about December 2026 (exact date not shown)",
+  "budget": "Budget $10 to $30",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2026-12",
+  "url": "https://www.tr.freelancer.com/projects/content-marketing/Roofing-Local-Citation-SEO-Submissions",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-roofing-brooklyn-statewide-ads",
+  "trade": "roofing",
+  "title": "Roof replacement business, Brooklyn, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Google Ads"
+  ],
+  "ask": "Wants someone to run Google, Facebook and LinkedIn ads across the state that bring in homeowners ready to replace a roof within 90 days.",
+  "source": "Freelancer.com",
+  "posted": "Posted about July 2026",
+  "budget": "Budget $30 to $250",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2026-07",
+  "url": "https://www.fr.freelancer.com/projects/google-ads/Statewide-Roofing-Leads-Via-Ads.html",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-roofing-silver-spring-gutters",
+  "trade": "roofing",
+  "title": "Roofing, gutters and siding business, Silver Spring, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website"
+  ],
+  "ask": "Wants to replace an old home improvement website with a modern one that brings in roofing, gutter and siding leads, with separate quote forms.",
+  "source": "Freelancer.com",
+  "posted": "Posted about December 2026 (exact date not shown)",
+  "budget": "Budget $30 to $250",
+  "status": "Awarded",
+  "open": false,
+  "date": "2026-12",
+  "url": "https://www.br.freelancer.com/projects/web-development/Powered-Home-Improvement-Website",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-hvac-americool-comfort",
+  "trade": "hvac",
+  "title": "Americool Comfort, San Jose, California",
+  "phone": "(408) 901-9625",
+  "phoneUrl": "https://americool.us/contact-us/",
+  "needs": [
+   "Website"
+  ],
+  "ask": "Wants its WordPress website refreshed. The company does home and commercial heating and cooling across the Bay Area.",
+  "source": "Freelancer.com",
+  "posted": "Posted about November 2026",
+  "budget": "Budget $250 to $750",
+  "status": "Awarded",
+  "open": false,
+  "date": "2026-11",
+  "url": "https://www.freelancer.com/projects/web-design/hvac-wordpress-site-refresh",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-plumbing-chula-vista-water-heater",
+  "trade": "plumbing",
+  "title": "Water heater replacement business, Chula Vista, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Google Ads"
+  ],
+  "ask": "Wants to move its ad money away from Yelp and have a specialist run Google Ads for local tank water heater replacement.",
+  "source": "Freelancer.com",
+  "posted": "Posted about late 2025 (exact date not shown)",
+  "budget": "Budget $750 to $1,500",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2025-11",
+  "url": "https://www.freelancer.com/projects/google-ads/water-heater-google-ads-campaign.html",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-plumbing-mr-water-heater",
+  "trade": "plumbing",
+  "title": "Mr. Water Heater, Boca Raton, Florida",
+  "phone": "(561) 300-5075",
+  "phoneUrl": "https://bestwaterheater.com/about-us",
+  "needs": [
+   "Website"
+  ],
+  "ask": "Ran a design contest for a website of five or more pages showing its water heater and water treatment products. The design was chosen.",
+  "source": "DesignCrowd",
+  "posted": "Posted about July 2026",
+  "budget": "Budget $700",
+  "status": "Awarded",
+  "open": false,
+  "date": "2026-07",
+  "url": "https://www.designcrowd.com/jobs/job/4117300",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-plumbing-ic-plumbing-nyc",
+  "trade": "plumbing",
+  "title": "I C Plumbing Services LLC, New York, New York",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website"
+  ],
+  "ask": "Wants landing pages for emergency plumbing, no heat, water heaters and drain cleaning, plus a GoHighLevel system for leads and follow-up. Its main Wix website was still being built.",
+  "source": "Freelancer.com",
+  "posted": "Posted about March 2026 (exact date not shown)",
+  "budget": "Budget $250 to $750",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2026-03",
+  "url": "https://www.br.freelancer.com/projects/go-high-level/gohighlevel-expert-for-plumbing-business",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-paez-land-management",
+  "trade": "remodeling",
+  "title": "Paez Land Management, home builder and renovator, Northwest Georgia",
+  "phone": "(706) 262-4257",
+  "phoneUrl": "https://www.paezlandmanagement.com/contact",
+  "needs": [
+   "Website",
+   "SEO"
+  ],
+  "ask": "Wants its Wix website improved, with new pages aimed at Google and AI search, a cost calculator and page templates.",
+  "source": "Freelancer.com",
+  "posted": "Posted about December 2026",
+  "budget": "Budget from $50 an hour",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2026-12",
+  "url": "https://www.vn.freelancer.com/projects/wix/Wix-website-build-out-SEO",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-pathfinder-aurora",
+  "trade": "remodeling",
+  "title": "Pathfinder Construction LLC, Aurora, Illinois",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website",
+   "SEO"
+  ],
+  "ask": "Wants a construction website with estimate requests, project photos and an insurance restoration section, plus local SEO for Aurora and Chicagoland.",
+  "source": "Freelancer.com",
+  "posted": "Posted about September 2026",
+  "budget": "Budget $8 to $15 an hour",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2026-09",
+  "url": "https://www.vn.freelancer.com/projects/web-development/construction-website-with-booking",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-newcastle-ca",
+  "trade": "remodeling",
+  "title": "Licensed construction company, Newcastle, California",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website",
+   "SEO",
+   "Google Ads"
+  ],
+  "ask": "Wants its website redone, plus local SEO, Google Ads and Meta ads for Sacramento and Placer County.",
+  "source": "Freelancer.com",
+  "posted": "Posted about September 2026",
+  "budget": "Budget $250 to $750",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2026-09",
+  "url": "https://www.tr.freelancer.com/projects/digital-marketing/digital-marketing-seo-specialist-for-40672986",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-dream-homes-darien",
+  "trade": "remodeling",
+  "title": "Dream Homes Design & Build, custom home builder, Darien, Illinois",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website"
+  ],
+  "ask": "Wants a high-end portfolio website with new homes, floor plans and consultation requests for Chicago's southwest and western suburbs.",
+  "source": "Freelancer.com",
+  "posted": "Posted about October 2026",
+  "budget": "Budget $750 to $1,500",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2026-10",
+  "url": "https://www.freelancer.com/projects/web-development/Contractor-Portfolio-Website-Development",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-nj-painting",
+  "trade": "remodeling",
+  "title": "Painting company, Washington Township, New Jersey",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website",
+   "SEO",
+   "Business Profile"
+  ],
+  "ask": "Wants a website, Google Business Profile work, social media and local SEO for South Jersey and Philadelphia. It paints homes and businesses.",
+  "source": "Freelancer.com",
+  "posted": "Posted December 2026",
+  "budget": "Budget $15 to $25 an hour",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2026-12",
+  "url": "https://www.freelancer.com/projects/internet-marketing/Painting-Company-Website-Lead-Generation",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-mesa-tile",
+  "trade": "remodeling",
+  "title": "Tile setting company, Mesa, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "SEO",
+   "Business Profile"
+  ],
+  "ask": "Small tile company wants to reach homeowners and contractors by ranking in Google Maps and search, plus social media.",
+  "source": "Freelancer.com",
+  "posted": "Posted about February 2026 (exact date not shown)",
+  "budget": "Budget $8 to $15 an hour",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2026-02",
+  "url": "https://www.br.freelancer.com/projects/lead-generation/tile-installer-lead-generation-campaign",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-mansfield-tile",
+  "trade": "remodeling",
+  "title": "Tile installation company, Mansfield, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website"
+  ],
+  "ask": "Wanted a simple website with services, photos and a contact form. The project is marked completed, so SEO or ads may be the better offer.",
+  "source": "Freelancer.com",
+  "posted": "Posted about January 2026 (exact date not shown)",
+  "budget": "Budget $250 to $750",
+  "status": "Awarded",
+  "open": false,
+  "date": "2026-01",
+  "url": "https://www.freelancer.com/projects/web-design/classic-tile-installer-website",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-leander-builder",
+  "trade": "remodeling",
+  "title": "Custom home and commercial remodeling company, Leander, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website"
+  ],
+  "ask": "Wanted a website built to bring in leads for custom homes and commercial remodeling. The project is marked completed, so SEO or ads may be the better offer.",
+  "source": "Freelancer.com",
+  "posted": "Posted about March 2026 (exact date not shown)",
+  "budget": "Budget $750 to $1,500",
+  "status": "Awarded",
+  "open": false,
+  "date": "2026-03",
+  "url": "https://www.freelancer.com/projects/cms/lead-focused-builder-website.html",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-fruita-builder",
+  "trade": "remodeling",
+  "title": "Custom home builder, Fruita, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website"
+  ],
+  "ask": "Wants an elegant website that gets visitors to ask for a quote on a custom home.",
+  "source": "Freelancer.com",
+  "posted": "Posted about August 2026",
+  "budget": "Budget $30 to $250",
+  "status": "Awarded",
+  "open": false,
+  "date": "2026-08",
+  "url": "https://www.tr.freelancer.com/projects/web-design/elegant-home-builder-website",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-zephyrhills",
+  "trade": "remodeling",
+  "title": "Home renovation company, Zephyrhills, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website",
+   "SEO"
+  ],
+  "ask": "Wants a website that brings in local homeowners, with a contact form on every page, basic SEO and easy editing.",
+  "source": "Freelancer.com",
+  "posted": "Posted about February 2026 (exact date not shown)",
+  "budget": "Budget $30 to $250",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2026-02",
+  "url": "https://www.freelancer.com/projects/web-design/home-renovation-lead-gen-website.html",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-san-antonio-gc",
+  "trade": "remodeling",
+  "title": "General contractor, San Antonio, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website"
+  ],
+  "ask": "Wants a website covering home building, renovations and remodeling, with past projects, reviews and a contact form.",
+  "source": "Freelancer.com",
+  "posted": "Posted about mid 2025 (exact date not shown)",
+  "budget": "Budget $250 to $750",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2025-07",
+  "url": "https://www.freelancer.com/projects/web-development/General-Contractor-Website-Development.html",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-winnetka-construction",
+  "trade": "remodeling",
+  "title": "Construction company, Winnetka, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website"
+  ],
+  "ask": "Wanted its dated website modernized, made mobile friendly and sped up. The project is marked completed, so SEO or ads may be the better offer.",
+  "source": "Freelancer.com",
+  "posted": "Posted about October 2026",
+  "budget": "Budget $250 to $750",
+  "status": "Awarded",
+  "open": false,
+  "date": "2026-10",
+  "url": "https://www.br.freelancer.com/projects/web-design/Construction-Website-Modernization",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-remodeling-crc-builders",
+  "trade": "remodeling",
+  "title": "CRC Builders, North Oxford, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website",
+   "SEO"
+  ],
+  "ask": "Wanted a new SEO-friendly website for homeowners with services and projects. The project is marked completed, so SEO or ads may be the better offer.",
+  "source": "Freelancer.com",
+  "posted": "Posted about late 2025 (exact date not shown)",
+  "budget": "Budget $250 to $750",
+  "status": "Awarded",
+  "open": false,
+  "date": "2025-10",
+  "url": "https://www.freelancer.com/projects/web-design/construction-company-website-design-39901317.html",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "r2-repair-provo-electronics",
+  "trade": "repair",
+  "title": "Electronics repair company, Provo, US (state not shown)",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Website"
+  ],
+  "ask": "Wants a clean, modern website with its services, an about page and a quote request form.",
+  "source": "Freelancer.com",
+  "posted": "Posted about mid 2025 (exact date not shown)",
+  "budget": "Budget $250 to $750",
+  "status": "Closed to new bids",
+  "open": false,
+  "date": "2025-07",
+  "url": "https://www.freelancer.com/projects/web-design/Electronics-Repair-Website-Development.html",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "roofing-veterans-choice-central-florida",
+  "trade": "roofing",
+  "title": "Veterans Choice Roofing, Central Florida",
+  "phone": "(727) 494-2893",
+  "phoneUrl": "https://veteranschoiceroofing.com/",
+  "needs": [
+   "SEO",
+   "Website"
+  ],
+  "ask": "Moved to a new website, but Google still showed the old address with an under construction page and the new site did not appear. Asked how to fix it.",
+  "source": "the Squarespace forum",
+  "posted": "Posted October 1, 2024",
+  "budget": "",
+  "status": "Replies need a forum account",
+  "open": false,
+  "date": "2024-10-01",
+  "url": "https://forum.squarespace.com/topic/321618-old-domain-and-site-keeps-popping-up-on-google/",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "electrical-liberty-integrated-bensalem",
+  "trade": "electrical",
+  "title": "Liberty Integrated Solutions, Bensalem, Pennsylvania",
+  "phone": "(215) 743-8300",
+  "phoneUrl": "https://www.libertyintegrated.com/about-us",
+  "needs": [
+   "Website"
+  ],
+  "ask": "Launched a first website for the electrical construction and service company and asked people outside the office what to change or upgrade.",
+  "source": "the Squarespace forum",
+  "posted": "Posted August 5, 2024",
+  "budget": "",
+  "status": "Replies need a forum account",
+  "open": false,
+  "date": "2024-08-05",
+  "url": "https://forum.squarespace.com/topic/318186-i-just-recently-launched-my-companys-site-open-to-feedback-on-what-to-change-or-how-to-upgrade-features-of-the-site/",
+  "checked": "December 30, 2026"
+ },
+ {
+  "id": "plumbing-solo-massachusetts-forum",
+  "trade": "plumbing",
+  "title": "One-person plumbing company, Massachusetts",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Google Ads",
+   "SEO"
+  ],
+  "ask": "Recently moved to Massachusetts and does service calls and drain cleaning. Asked for a good marketing company and what budget would bring in a few calls a day.",
+  "source": "Plumbing Forums",
+  "posted": "Post date not shown (poster joined January 1, 2024)",
+  "budget": "",
+  "status": "Replies need a forum account",
+  "open": false,
+  "date": "",
+  "url": "https://www.plumbingforums.com/threads/i-could-use-some-help-with-marketing.25395/",
   "checked": "December 30, 2026"
  }
 ];

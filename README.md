@@ -9,6 +9,8 @@ A phone-friendly CRM of US businesses that posted online asking for Google Ads, 
 3. Leave the build settings as they are and choose **Deploy**.
 4. Open the address that Netlify gives you.
 
+Later changes to the `main` branch go live by themselves, because Netlify deploys again after each push.
+
 There are no settings, keys or database accounts to add. `netlify.toml` holds the setup.
 
 ## What to know
