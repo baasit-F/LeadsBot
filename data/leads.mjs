@@ -4194,5 +4194,483 @@ export default [
   "date": "",
   "url": "https://www.plumbingforums.com/threads/i-could-use-some-help-with-marketing.25395/",
   "checked": "December 30, 2026"
+ },
+ {
+  "id": "google-phonehut-fremont",
+  "trade": "repair",
+  "title": "PhoneHut Cell Phone and Laptop Repair, Fremont, California",
+  "phone": "(510) 320-7590",
+  "phoneUrl": "https://gophonehut.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Two suspected fake 1-star reviews were reported but are stuck without a decision, one for more than three years. They want help getting them reviewed.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 20, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-12-20",
+  "url": "https://support.google.com/business/thread/482111424?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with suspected fake Google reviews. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "note": "This is only about reviews, so ranking or SEO may be the better offer."
+ },
+ {
+  "id": "google-millennium-trenz-denver",
+  "trade": "repair",
+  "title": "Millennium Trenz Wireless, Denver, Colorado",
+  "phone": "(303) 942-8008",
+  "phoneUrl": "https://mtrenz.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "A new business description has been stuck for weeks, showing as pending in one place and rejected in another. They want help getting it approved.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Dec 1, 2026",
+  "budget": "",
+  "status": "Open to replies",
+  "open": true,
+  "date": "2026-12-01",
+  "url": "https://support.google.com/business/thread/479823887?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with a stuck edit on your Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+ },
+ {
+  "id": "google-sonan-tech-oak-ridge",
+  "trade": "repair",
+  "title": "Sonan Tech, Oak Ridge North, Texas",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google rejected three verification videos for their new second shop. They say the delay is keeping them from reaching customers.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Oct 23, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-10-23",
+  "url": "https://support.google.com/business/thread/474283581?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with verifying your new shop on Google. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+ },
+ {
+  "id": "google-irepair-mission",
+  "trade": "repair",
+  "title": "iRepair, Mission, Texas",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Wants help with a group of 1-star Google reviews that do not match any customer in the shop's records.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Sep 10, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-09-10",
+  "url": "https://support.google.com/business/thread/466331867?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with suspicious 1-star Google reviews. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "note": "This is only about reviews, so ranking or SEO may be the better offer."
+ },
+ {
+  "id": "google-techy-tulsa",
+  "trade": "repair",
+  "title": "Techy Tulsa, Tulsa, Oklahoma",
+  "phone": "(539) 233-8013",
+  "phoneUrl": "https://techycompany.com/tulsa-ok-walmart-2",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Reported a 1-star review from someone who was not a customer and it has been stuck without a decision for about four weeks.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Sep 4, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-09-04",
+  "url": "https://support.google.com/business/thread/465023991?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with a suspected fake Google review. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "note": "Techy lists three stores in Tulsa and the post does not say which one. This number is the one inside Walmart on South Memorial Drive. This is only about reviews, so ranking or SEO may be the better offer."
+ },
+ {
+  "id": "google-tech-in-trouble",
+  "trade": "repair",
+  "title": "Tech in Trouble, Upstate New York / Northeast Pennsylvania",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "They were hit with a 1-star review they say is fake, and the appeal was denied. They say the same reviewer hit other shops in the region.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Aug 22, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-08-22",
+  "url": "https://support.google.com/business/thread/461654040?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with a suspected fake Google review. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "note": "The area is worked out from the post, so confirm where they are. This is only about reviews, so ranking or SEO may be the better offer."
+ },
+ {
+  "id": "google-laptopmd-new-york",
+  "trade": "repair",
+  "title": "LaptopMD+, New York, New York",
+  "phone": "(212) 920-4833",
+  "phoneUrl": "https://laptopmd.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google hid the shop's 1,400-plus reviews and blocked new ones for the second time this year. They want to know what triggers it and how to get the reviews back.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Aug 7, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-08-07",
+  "url": "https://support.google.com/business/thread/457935617?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your hidden Google reviews. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "note": "This is only about reviews, so ranking or SEO may be the better offer."
+ },
+ {
+  "id": "google-trueonefix-tampa",
+  "trade": "repair",
+  "title": "TrueOneFix Computer Repair, Tampa, Florida",
+  "phone": "(813) 438-2888",
+  "phoneUrl": "https://trueonefix.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Four negative reviews they believe are fake are still up after Google rejected their appeals. They want help getting them removed.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Jul 29, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-07-29",
+  "url": "https://support.google.com/business/thread/455649568?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with suspected fake Google reviews. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "note": "This is only about reviews, so ranking or SEO may be the better offer."
+ },
+ {
+  "id": "google-ironwood-pcs-raleigh",
+  "trade": "repair",
+  "title": "Ironwood PCs, Raleigh area, North Carolina",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "An appeal over a Google review has been stuck since April. They want help getting a decision.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Jul 29, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-07-29",
+  "url": "https://support.google.com/business/thread/455711418?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with a stuck Google review appeal. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "note": "The area is worked out from the post, so confirm where they are. This is only about reviews, so ranking or SEO may be the better offer."
+ },
+ {
+  "id": "google-bradenton-pc-repair",
+  "trade": "repair",
+  "title": "Bradenton PC Repair, Bradenton, Florida",
+  "phone": "(941) 567-4017",
+  "phoneUrl": "https://bradentonpcrepair.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Fifteen years of replies to customer reviews suddenly vanished from their profile. They asked what to do.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Jul 22, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-07-22",
+  "url": "https://support.google.com/business/thread/453619125?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with missing replies on your Google reviews. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "note": "This is only about reviews, so ranking or SEO may be the better offer."
+ },
+ {
+  "id": "google-onsite-louisville",
+  "trade": "repair",
+  "title": "On-Site Louisville Computer Repair Company, Louisville, Kentucky",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile",
+   "SEO"
+  ],
+  "ask": "A competitor shows above them on Google Maps even for their own business name. They later added that their rankings dropped after a service area change.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Jul 15, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-07-15",
+  "url": "https://support.google.com/business/thread/451513779?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your Google Maps ranking. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+ },
+ {
+  "id": "google-znt-electronics-monsey",
+  "trade": "repair",
+  "title": "ZNT Electronics, Monsey, New York",
+  "phone": "(347) 509-6988",
+  "phoneUrl": "https://zntelectronics.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their profile for a home-based phone repair business is suspended and the video verification was not approved. They want it back online.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted May 29, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-05-29",
+  "url": "https://support.google.com/business/thread/437578331?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+ },
+ {
+  "id": "google-rapid-repair-bellevue",
+  "trade": "repair",
+  "title": "Rapid Repair, Bellevue, Nebraska",
+  "phone": "(531) 359-9640",
+  "phoneUrl": "https://business.bellevuenebraska.com/list/member/rapid-repair-11538",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their profile was suspended just before the shop's grand opening. They sent an appeal with proof and want it reviewed.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Feb 7, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-02-07",
+  "url": "https://support.google.com/business/thread/408242824?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+ },
+ {
+  "id": "google-fenns-eau-claire",
+  "trade": "repair",
+  "title": "Fenns Phone Repair, Eau Claire, Wisconsin",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their profile for the Oakwood Mall shop is suspended and the reinstatement request was denied. They want help getting it back.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Jan 22, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-01-22",
+  "url": "https://support.google.com/business/thread/404011527?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+ },
+ {
+  "id": "google-pasco-pc-fix",
+  "trade": "repair",
+  "title": "Pasco PC Fix, New Port Richey, Florida",
+  "phone": "(727) 325-2421",
+  "phoneUrl": "https://pascopcfix.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their profile was disabled and two appeals were denied without a clear reason. It was still disabled two weeks later.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Jan 2, 2026",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2026-01-02",
+  "url": "https://support.google.com/business/thread/399208694?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your disabled Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+ },
+ {
+  "id": "google-computer-repair-auburn-wa",
+  "trade": "repair",
+  "title": "Computer repair shop, Auburn, Washington",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Google has denied their mall shop's profile more than a dozen times without a clear reason. They sent licences, bills and photos and still cannot get approved.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Nov 29, 2025",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2025-11-29",
+  "url": "https://support.google.com/business/thread/391037245?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+ },
+ {
+  "id": "google-phone-repair-houston",
+  "trade": "repair",
+  "title": "Phone Repair Houston, Houston, Texas",
+  "phone": "(832) 819-6591",
+  "phoneUrl": "https://www.phonerepairhouston.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their profile was suspended and the first appeal was denied. A volunteer on the thread later said the listing was live again.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Jun 17, 2025",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2025-06-17",
+  "url": "https://support.google.com/business/thread/351368997?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "note": "Their profile was reported live again, so ask how it is doing now."
+ },
+ {
+  "id": "google-smart-fix-elgin",
+  "trade": "repair",
+  "title": "Smart Fix Phone Repair, Elgin, Illinois",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Changing the business name on Google triggered a new verification, and no way to verify was offered. They say it is hurting their online presence.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Mar 15, 2025",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2025-03-15",
+  "url": "https://support.google.com/business/thread/331180197?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with verifying your Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+ },
+ {
+  "id": "google-bdj-las-vegas",
+  "trade": "repair",
+  "title": "BDJ MacBook & Computer Phone Repair, Las Vegas, Nevada",
+  "phone": "(702) 550-8540",
+  "phoneUrl": "https://macbooklogicboardfix.com/",
+  "needs": [
+   "Business Profile"
+  ],
+  "ask": "Their profile was suspended after a move from Los Angeles to Las Vegas, and the appeal was denied. They say it is hurting the business badly.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Nov 12, 2024",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2024-11-12",
+  "url": "https://support.google.com/business/thread/307430518?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+ },
+ {
+  "id": "google-cpr-mason-city",
+  "trade": "repair",
+  "title": "CPR Cell Phone Repair, Mason City, Iowa",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "Business Profile",
+   "SEO"
+  ],
+  "ask": "Their 12-year-old profile disappeared along with its reviews and search ranking, and a new one is stuck in processing. They want it restored.",
+  "source": "Google's Business Profile forum",
+  "posted": "Posted Oct 31, 2024",
+  "budget": "",
+  "status": "Thread locked to replies",
+  "open": false,
+  "date": "2024-10-31",
+  "url": "https://support.google.com/business/thread/305035247?hl=en",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your missing Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+ },
+ {
+  "id": "r4-it-services-of-ga-dallas",
+  "trade": "repair",
+  "title": "IT Services of GA (now TechSGA), Dallas, Georgia",
+  "phone": "(770) 276-9770",
+  "phoneUrl": "https://www.itservega.com/",
+  "needs": [
+   "Website",
+   "More customers"
+  ],
+  "ask": "Asked other computer business owners to review its website. It wants to know what to change so visitors stay interested.",
+  "source": "the Technibble forum",
+  "posted": "Posted October 22, 2024",
+  "budget": "",
+  "status": "Replies need a forum account",
+  "open": false,
+  "date": "2024-10-22",
+  "url": "https://www.technibble.com/forums/threads/website-critique.91455/",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on the Technibble forum asking for feedback on your website. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "note": "Dallas here is the city in Georgia. They also sell web design themselves, so lead with Business Profile and SEO."
+ },
+ {
+  "id": "r4-new-jersey-computer-repair-leads",
+  "trade": "repair",
+  "title": "Computer repair business, New Jersey",
+  "phone": "",
+  "phoneUrl": "",
+  "needs": [
+   "More customers",
+   "Marketing"
+  ],
+  "ask": "Asked whether anyone has had success paying a lead generation company. Several have pitched the business and it is reluctant to use them, but it says word of mouth is slow.",
+  "source": "the Technibble forum",
+  "posted": "Posted April 7, 2025",
+  "budget": "",
+  "status": "Replies need a forum account",
+  "open": false,
+  "date": "2025-04-07",
+  "url": "https://www.technibble.com/forums/threads/has-anyone-ever-been-successfull-with-a-lead-generation-company.91981/",
+  "checked": "December 31, 2026",
+  "opener": "Hi, we saw your post on the Technibble forum asking about ways to get more customers. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "note": "They are wary of companies that sell leads, so make clear this is not one."
+ },
+ {
+  "id": "r4-pc-land-blacksburg",
+  "trade": "repair",
+  "title": "PC Land Electronic Repair LLC, Blacksburg, Virginia",
+  "phone": "(540) 739-3204",
+  "phoneUrl": "https://www.pclandonline.com/",
+  "needs": [
+   "SEO",
+   "Business Profile",
+   "Marketing"
+  ],
+  "ask": "Electronics repair shop that wanted a summer 2025 intern for keyword research, website SEO updates, social media and email. The work also covered local marketing such as Google My Business. Applications have closed.",
+  "source": "Virginia TOP",
+  "posted": "Posted by May 16, 2025",
+  "budget": "",
+  "status": "Closed",
+  "open": false,
+  "date": "2025-05-16",
+  "url": "https://virginiatop.org/internship/digital-marketing-and-sales-intern-pc-land-electronic-repair-llc/",
+  "checked": "December 31, 2026",
+  "role": "Digital Marketing and Sales Intern",
+  "opener": "Hi, we saw your listing for a Digital Marketing and Sales Intern to work on SEO and Google My Business. We help repair stores with both. Do you still need a hand?"
  }
 ];

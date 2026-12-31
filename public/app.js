@@ -59,7 +59,9 @@
     const needs = andList((l.needs || []).map((n) => NEED[n] || n));
     const forWhat = l.role ? ` for ${/^[aeiou]/i.test(l.role) ? "an" : "a"} ${l.role}` : needs ? ` asking for help with ${needs}` : "";
     if (!l.source) return "Hi, are you still looking for help with your marketing?";
-    return `Hi, we saw your ${l.role ? "job post" : "post"} on ${l.source}${forWhat}. Are you still looking?`;
+    // The offer to repair stores is Google Business Profile and SEO help. It promises no results.
+    const offer = l.trade === "repair" && !l.role ? " We help repair stores with their Google Business Profile and SEO." : "";
+    return `Hi, we saw your ${l.role ? "job post" : "post"} on ${l.source}${forWhat}.${offer} Are you still looking?`;
   };
   // Owners asking for the service itself come before companies hiring for a marketing job.
   const hiring = (l) => !!l.role;
