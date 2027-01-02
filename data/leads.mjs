@@ -1,4 +1,5 @@
 // Leads found on public posts. Each one links to the post it came from.
+// other: true marks a lead that did not ask for SEO or more leads.
 export default [
  {
   "id": "hvac-nardco-anderson",
@@ -154,7 +155,8 @@ export default [
   "url": "https://www.tealhq.com/job/marketing-social-media-manager_7ea1ad5719dc252ef03cf6b206c60301bd825",
   "checked": "December 30, 2026",
   "role": "Marketing & Social Media Manager",
-  "note": "They want to hire someone, so you would be offering your service instead of a new employee."
+  "note": "They want to hire someone, so you would be offering your service instead of a new employee.",
+  "other": true
  },
  {
   "id": "hvac-dh-tucson",
@@ -220,7 +222,8 @@ export default [
   "url": "https://nismonline.org/job/marketing-digital-content-coordinator",
   "checked": "December 30, 2026",
   "role": "Marketing & Digital Content Coordinator",
-  "note": "They want to hire someone, so you would be offering your service instead of a new employee."
+  "note": "They want to hire someone, so you would be offering your service instead of a new employee.",
+  "other": true
  },
  {
   "id": "plumbing-haven-columbus",
@@ -404,7 +407,8 @@ export default [
   "url": "https://www.tealhq.com/job/marketing-coordinator_7ea1a58d16f62c19b131f6bff13895d11e2a8",
   "checked": "December 30, 2026",
   "role": "Marketing Coordinator",
-  "note": "They want to hire someone, so you would be offering your service instead of a new employee."
+  "note": "They want to hire someone, so you would be offering your service instead of a new employee.",
+  "other": true
  },
  {
   "id": "plumbing-mr-rooter-virginia-beach",
@@ -426,7 +430,8 @@ export default [
   "url": "https://app.careerplug.com/jobs/3335302/apps/new",
   "checked": "December 30, 2026",
   "role": "Marketing & Social Media Coordinator",
-  "note": "They want to hire someone, so you would be offering your service instead of a new employee."
+  "note": "They want to hire someone, so you would be offering your service instead of a new employee.",
+  "other": true
  },
  {
   "id": "electrical-dawsons-fuquay-varina",
@@ -448,7 +453,8 @@ export default [
   "url": "https://dawsonselectricinc.recruitee.com/o/marketing-coordinator",
   "checked": "December 30, 2026",
   "role": "Marketing Coordinator",
-  "note": "They want to hire someone, so you would be offering your service instead of a new employee."
+  "note": "They want to hire someone, so you would be offering your service instead of a new employee.",
+  "other": true
  },
  {
   "id": "electrical-cummings-fort-worth",
@@ -515,7 +521,8 @@ export default [
   "url": "https://www.tealhq.com/job/marketing-coordinator_7ea1a62fda74de86f5a1f99cfc2892e55ec52",
   "checked": "December 30, 2026",
   "role": "Marketing Coordinator",
-  "note": "They want to hire someone, so you would be offering your service instead of a new employee."
+  "note": "They want to hire someone, so you would be offering your service instead of a new employee.",
+  "other": true
  },
  {
   "id": "electrical-mr-electric-huntsville",
@@ -702,7 +709,8 @@ export default [
   "url": "https://app.careerplug.com/jobs/3031341",
   "checked": "December 30, 2026",
   "role": "Marketing & Operations Coordinator",
-  "note": "They want to hire someone, so you would be offering your service instead of a new employee."
+  "note": "They want to hire someone, so you would be offering your service instead of a new employee.",
+  "other": true
  },
  {
   "id": "easy-garage-door-repair-houston-tx",
@@ -1008,7 +1016,8 @@ export default [
   "checked": "December 30, 2026",
   "role": "Marketing Intern",
   "opener": "Hi, we saw the job post on your careers page for a Marketing Intern. Are you still looking?",
-  "note": "They want to hire someone, so you would be offering your service instead of a new employee."
+  "note": "They want to hire someone, so you would be offering your service instead of a new employee.",
+  "other": true
  },
  {
   "id": "tekdep-los-angeles",
@@ -1053,7 +1062,8 @@ export default [
   "checked": "December 30, 2026",
   "role": "E-Commerce Sales, Marketing, Brand Ambassador",
   "opener": "Hi, we saw the job post on your careers page for an E-Commerce Sales, Marketing, Brand Ambassador. Are you still looking?",
-  "note": "They want to hire someone, so you would be offering your service instead of a new employee."
+  "note": "They want to hire someone, so you would be offering your service instead of a new employee.",
+  "other": true
  },
  {
   "id": "garage-north-georgia",
@@ -1072,7 +1082,8 @@ export default [
   "open": true,
   "date": "2026-12",
   "url": "https://support.google.com/business/thread/482127497/business-profile-suspended-and-account-restricted-appeal-denied-with-no-reason-given?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "garage-door-repair-boise",
@@ -1091,7 +1102,8 @@ export default [
   "open": false,
   "date": "2026-09",
   "url": "https://support.google.com/business/thread/464580242/google-business-profile-suspension?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "garage-abc-dc-maryland",
@@ -1383,7 +1395,8 @@ export default [
   "open": false,
   "date": "2025-12",
   "url": "https://www.freelancer.com/projects/digital-marketing/Google-Business-Setup-for-Roofing.html",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "roofing-park-city-seo",
@@ -1442,7 +1455,8 @@ export default [
   "open": false,
   "date": "2026-12",
   "url": "https://www.tr.freelancer.com/projects/elementor/elementor-roofing-website-build",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "roofing-danville-assistant",
@@ -1716,7 +1730,8 @@ export default [
   "open": false,
   "date": "2026-10",
   "url": "https://www.freelancer.com/projects/business-management/google-verification-for-plumbing-service",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "plumbing-plumbing-business-phoenix-us",
@@ -1735,7 +1750,8 @@ export default [
   "open": false,
   "date": "2026-11",
   "url": "https://www.fi.freelancer.com/projects/web-design/service-focused-plumbing-website-build",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "plumbing-plumbing-company-tacoma-us",
@@ -1834,7 +1850,8 @@ export default [
   "open": false,
   "date": "2025-12",
   "url": "https://www.freelancer.com/projects/web-design/Professional-Plumbing-Company-Website",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "electrical-electrical-contractor-sacramento-california",
@@ -1912,7 +1929,8 @@ export default [
   "open": false,
   "date": "2026-01",
   "url": "https://www.freelancer.com/projects/web-design/Electrical-Business-Website.html",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "electrical-electrical-company-phoenix-arizona",
@@ -1991,7 +2009,8 @@ export default [
   "open": false,
   "date": "2026-10",
   "url": "https://www.freelancer.com/projects/social-media-management/interior-design-social-media-management",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "interior-design-studio-palm-beach-fl",
@@ -2030,7 +2049,8 @@ export default [
   "open": false,
   "date": "2026-09",
   "url": "https://www.tr.freelancer.com/projects/web-design/Remodeling-Website-Classic-Logo",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "remodeler-arvada",
@@ -2310,7 +2330,8 @@ export default [
   "open": false,
   "date": "2026-07",
   "url": "https://www.freelancer.com/projects/shopify-development/streamlined-shopify-store-for",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "athens-mobile-computer-repair",
@@ -2349,7 +2370,8 @@ export default [
   "open": false,
   "date": "2025-08",
   "url": "https://www.freelancer.com/projects/web-development/commerce-Site-for-PCs-Repairs.html",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "computer-solutions-nyc-queens",
@@ -2469,7 +2491,8 @@ export default [
   "open": false,
   "date": "2018-06",
   "url": "https://www.technibble.com/forums/threads/has-anyone-tried-word-stream-for-google-adwords.79330/",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "compuclinic-provo",
@@ -2508,7 +2531,8 @@ export default [
   "open": false,
   "date": "2017-11",
   "url": "https://www.technibble.com/forums/threads/mobile-version-of-your-website.77092/",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "abet-computers-toledo",
@@ -2527,7 +2551,8 @@ export default [
   "open": false,
   "date": "2017-10",
   "url": "https://www.technibble.com/forums/threads/just-recreated-my-website-hows-it-looks.76776/",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "green-bay-computer-repair",
@@ -2643,7 +2668,8 @@ export default [
   "open": false,
   "date": "2010-12",
   "url": "https://www.technibble.com/forums/threads/hello-everyone-aarons-pc-support-asking-for-critique-please.22711/",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "cumberland-cellphone",
@@ -2721,7 +2747,8 @@ export default [
   "open": true,
   "date": "2026-12-25",
   "url": "https://support.google.com/business/thread/482793449/nj-roofing-contractor-suspended-dec-24-by-automated-moderation-appeal-under-review?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-cal-bay-roofing",
@@ -2740,7 +2767,8 @@ export default [
   "open": true,
   "date": "2026-12-30",
   "url": "https://support.google.com/business/thread/483306783/repeated-video-verification-rejections-%E2%80%93-request-for-escalation?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-total-repair-now-austin",
@@ -2759,7 +2787,8 @@ export default [
   "open": true,
   "date": "2026-12-30",
   "url": "https://support.google.com/business/thread/483292170/reviews-restored-by-google-still-not-visible-profile-lost-verified-status?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-climate-coaches-davison",
@@ -2778,7 +2807,8 @@ export default [
   "open": true,
   "date": "2026-12-30",
   "url": "https://support.google.com/business/thread/483305001/service-area-hvac-business-video-verification-rejected-no-live-call-option?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-perfect-door-renovations-arkansas",
@@ -2798,7 +2828,8 @@ export default [
   "date": "2026-12-30",
   "url": "https://support.google.com/business/thread/483304551/account-level-restriction-two-appeals-denied-%E2%80%94-requesting-manual-escalation?hl=en",
   "checked": "December 30, 2026",
-  "note": "The only number found belongs to a related real estate company, so it was left out."
+  "note": "The only number found belongs to a related real estate company, so it was left out.",
+  "other": true
  },
  {
   "id": "google-sury-plumbing-needville",
@@ -2817,7 +2848,8 @@ export default [
   "open": true,
   "date": "2026-12-28",
   "url": "https://support.google.com/business/thread/483079337/repeated-video-verification-rejections-and-generic-support-responses-request-for-manual-review?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-plumbers-rooters-pasadena",
@@ -2837,7 +2869,8 @@ export default [
   "date": "2026-12-28",
   "url": "https://support.google.com/business/thread/483117475/unable-to-correct-inaccurate-pricing-information-displayed-on-my-business-profile?hl=en",
   "checked": "December 30, 2026",
-  "note": "The state licence board showed their licence as suspended in October 2026, so check it first."
+  "note": "The state licence board showed their licence as suspended in October 2026, so check it first.",
+  "other": true
  },
  {
   "id": "google-j3r-garage-doors-tallahassee",
@@ -2856,7 +2889,8 @@ export default [
   "open": true,
   "date": "2026-12-30",
   "url": "https://support.google.com/business/thread/483280927/garage-door-business-failed-video-verification-twice-what-should-i-fix-before-trying-again?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-emergency-garage-doors-union-city",
@@ -2875,7 +2909,8 @@ export default [
   "open": false,
   "date": "2026-12-24",
   "url": "https://support.google.com/business/thread/482643574/business-profile-suspended-without-a-specific-explanation?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-garage-door-shop-california",
@@ -2894,7 +2929,8 @@ export default [
   "open": false,
   "date": "2026-12-24",
   "url": "https://support.google.com/business/thread/482587372/stuck-in-suspension-loop-reinstated-by-support-then-suspended-again-5-minutes-later?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-uga-garage-door-huntley",
@@ -2913,7 +2949,8 @@ export default [
   "open": true,
   "date": "2026-12-08",
   "url": "https://support.google.com/business/thread/480645092/second-appeal-denied-account-restricted-case-3-1258000041678-%E2%80%93-product-expert-escalation?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-tjf-electric-willington",
@@ -2933,7 +2970,8 @@ export default [
   "open": true,
   "date": "2026-12-28",
   "url": "https://support.google.com/business/thread/483145568/appeals-tool-shows-try-again-later-error-cannot-submit-appeal-for-suspended-profile?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-advance-tech-electric-miami",
@@ -2952,7 +2990,8 @@ export default [
   "open": true,
   "date": "2026-12-26",
   "url": "https://support.google.com/business/thread/482854738/service-area-electrician-video-verification-keeps-failing-support-only-sends-automatic-replies?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-eternal-exteriors-shippensburg",
@@ -2971,7 +3010,8 @@ export default [
   "open": true,
   "date": "2026-12-22",
   "url": "https://support.google.com/business/thread/482419390/service-area-roofing-business-%E2%80%94-video-verification-denied-repeatedly-no-other-methods-offered?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-pinnacle-home-services",
@@ -2990,7 +3030,8 @@ export default [
   "open": true,
   "date": "2026-12-24",
   "url": "https://support.google.com/business/thread/482644198/category-edit-not-approved-roofing-and-solar-business-stuck-as-general-contractor?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-roofing-chicago-relocated",
@@ -3009,7 +3050,8 @@ export default [
   "open": true,
   "date": "2026-12-30",
   "url": "https://support.google.com/business/thread/483239645/live-video-verification-completed-at-new-business-location-but-previous-address-remains-verified?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-masb-construction-oklahoma-city",
@@ -3029,7 +3071,8 @@ export default [
   "date": "2026-11-25",
   "url": "https://support.google.com/business/thread/479083199/support-said-8-missing-reviews-were-reinstated-nov-5-but-none-show-3-cases-since-august?hl=en",
   "checked": "December 30, 2026",
-  "note": "This is only about lost reviews, so ranking or a website may be the better offer."
+  "note": "This is only about lost reviews, so ranking or a website may be the better offer.",
+  "other": true
  },
  {
   "id": "google-d-and-i-construction-pros-la",
@@ -3048,7 +3091,8 @@ export default [
   "open": true,
   "date": "2026-12-30",
   "url": "https://support.google.com/business/thread/483311801/verification-approved-multiple-times-but-business-profile-is-still-not-publicly-visible?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-mosaic-luxe-boca-raton",
@@ -3068,7 +3112,8 @@ export default [
   "date": "2026-12-09",
   "url": "https://support.google.com/business/thread/480775494/review-appeal-stuck-in-escalated-status-since-february-2023-%E2%80%93-product-expert-assistance?hl=en",
   "checked": "December 30, 2026",
-  "note": "This is only about a review, so ranking or a website may be the better offer."
+  "note": "This is only about a review, so ranking or a website may be the better offer.",
+  "other": true
  },
  {
   "id": "google-next-hvac-south-san-francisco",
@@ -3087,7 +3132,8 @@ export default [
   "open": true,
   "date": "2026-11-16",
   "url": "https://support.google.com/business/thread/477891464/suspended-for-deceptive-content-2-appeals-rejected-%E2%80%93-real-licensed-hvac-office-issues-fixed?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-tornado-hvac-los-angeles",
@@ -3106,7 +3152,8 @@ export default [
   "open": true,
   "date": "2026-12-17",
   "url": "https://support.google.com/business/thread/481779232/urgent-established-hvac-business-two-failed-video-verifications-no-verification-options?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-christians-plumbing-lebanon-tn",
@@ -3146,7 +3193,8 @@ export default [
   "date": "2026-12-23",
   "url": "https://support.google.com/business/thread/482487021/two-fake-1-star-reviews-stuck-in-decision-pending-support-case-closed-with-no-decision?hl=en",
   "checked": "December 30, 2026",
-  "note": "This is only about reviews, so ranking or a website may be the better offer."
+  "note": "This is only about reviews, so ranking or a website may be the better offer.",
+  "other": true
  },
  {
   "id": "google-powell-sons-roofing-mayo",
@@ -3166,7 +3214,8 @@ export default [
   "date": "2026-12-28",
   "url": "https://support.google.com/business/thread/483088971/4-off-topic-reviews-meant-for-a-different-company-have-been-stuck-on-escalated-for-years?hl=en",
   "checked": "December 30, 2026",
-  "note": "This is only about reviews, so ranking or a website may be the better offer."
+  "note": "This is only about reviews, so ranking or a website may be the better offer.",
+  "other": true
  },
  {
   "id": "google-newagain-phone-repair-salisbury",
@@ -3185,7 +3234,8 @@ export default [
   "open": false,
   "date": "2026-11-05",
   "url": "https://support.google.com/business/thread/476608330?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-wireless-depot-san-antonio",
@@ -3204,7 +3254,8 @@ export default [
   "open": false,
   "date": "2026-11-02",
   "url": "https://support.google.com/business/thread/476019025?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-rams-computer-repair-harlingen",
@@ -3223,7 +3274,8 @@ export default [
   "open": false,
   "date": "2026-11-19",
   "url": "https://support.google.com/business/thread/478266782?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-mnm-computer-repair-warr-acres",
@@ -3263,7 +3315,8 @@ export default [
   "open": false,
   "date": "2026-10-16",
   "url": "https://support.google.com/business/thread/473186629?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-dunham-computer-services-glennville",
@@ -3282,7 +3335,8 @@ export default [
   "open": false,
   "date": "2026-09-13",
   "url": "https://support.google.com/business/thread/467003396?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-db-heating-ogden",
@@ -3301,7 +3355,8 @@ export default [
   "open": true,
   "date": "2026-12-27",
   "url": "https://support.google.com/business/thread/483050382?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-rapid-air-services-apex",
@@ -3320,7 +3375,8 @@ export default [
   "open": true,
   "date": "2026-12-24",
   "url": "https://support.google.com/business/thread/482734794?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-high-country-hvac-johnstown",
@@ -3339,7 +3395,8 @@ export default [
   "open": false,
   "date": "2026-12-19",
   "url": "https://support.google.com/business/thread/481952770?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-true-care-air-fort-myers",
@@ -3378,7 +3435,8 @@ export default [
   "open": true,
   "date": "2026-12-24",
   "url": "https://support.google.com/business/thread/482596541?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-the-plumbing-team-rockford",
@@ -3398,7 +3456,8 @@ export default [
   "open": true,
   "date": "2026-12-21",
   "url": "https://support.google.com/business/thread/482255141?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-uselman-plumbing-cottage-grove",
@@ -3417,7 +3476,8 @@ export default [
   "open": false,
   "date": "2026-12-17",
   "url": "https://support.google.com/business/thread/481738070?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-core-root-services-osseo",
@@ -3436,7 +3496,8 @@ export default [
   "open": true,
   "date": "2026-12-29",
   "url": "https://support.google.com/business/thread/483191911?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-nw-pro-remodeling-weatherford",
@@ -3455,7 +3516,8 @@ export default [
   "open": true,
   "date": "2026-12-15",
   "url": "https://support.google.com/business/thread/481499470?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-mma-construction-fresh-meadows",
@@ -3474,7 +3536,8 @@ export default [
   "open": false,
   "date": "2026-12-14",
   "url": "https://support.google.com/business/thread/481329241?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-robins-construction-austin",
@@ -3493,7 +3556,8 @@ export default [
   "open": false,
   "date": "2026-12-07",
   "url": "https://support.google.com/business/thread/480526660?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-roofing-cedar-park",
@@ -3512,7 +3576,8 @@ export default [
   "open": false,
   "date": "2026-12-24",
   "url": "https://support.google.com/business/thread/482635500?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-p-and-m-development-beckley",
@@ -3531,7 +3596,8 @@ export default [
   "open": true,
   "date": "2026-12-04",
   "url": "https://support.google.com/business/thread/480214402?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-top-choice-roofers-delaware",
@@ -3550,7 +3616,8 @@ export default [
   "open": true,
   "date": "2026-12-01",
   "url": "https://support.google.com/business/thread/479805001?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-paragon-exteriors-toms-river",
@@ -3569,7 +3636,8 @@ export default [
   "open": false,
   "date": "2026-11-23",
   "url": "https://support.google.com/business/thread/478852406?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-ed-electrical-solutions-chicago",
@@ -3588,7 +3656,8 @@ export default [
   "open": false,
   "date": "2026-12-11",
   "url": "https://support.google.com/business/thread/480952842?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-cyprus-electric-apache-junction",
@@ -3607,7 +3676,8 @@ export default [
   "open": false,
   "date": "2026-11-04",
   "url": "https://support.google.com/business/thread/476444383?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-rayo-electrical-port-st-lucie",
@@ -3647,7 +3717,8 @@ export default [
   "date": "2026-12-23",
   "url": "https://support.google.com/business/thread/482450501?hl=en",
   "checked": "December 30, 2026",
-  "note": "This is only about lost reviews, so ranking or a website may be the better offer."
+  "note": "This is only about lost reviews, so ranking or a website may be the better offer.",
+  "other": true
  },
  {
   "id": "google-1st-class-garage-door-south-jersey",
@@ -3666,7 +3737,8 @@ export default [
   "open": true,
   "date": "2026-12-22",
   "url": "https://support.google.com/business/thread/482327154?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-midwest-garage-door-omaha",
@@ -3685,7 +3757,8 @@ export default [
   "open": true,
   "date": "2026-09-18",
   "url": "https://support.google.com/business/thread/468475885?hl=en",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "google-neuba-design-los-angeles",
@@ -3802,7 +3875,8 @@ export default [
   "open": false,
   "date": "2026-11",
   "url": "https://www.freelancer.com/projects/web-design/hvac-wordpress-site-refresh",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "r2-plumbing-chula-vista-water-heater",
@@ -3840,7 +3914,8 @@ export default [
   "open": false,
   "date": "2026-07",
   "url": "https://www.designcrowd.com/jobs/job/4117300",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "r2-plumbing-ic-plumbing-nyc",
@@ -3939,7 +4014,8 @@ export default [
   "open": false,
   "date": "2026-10",
   "url": "https://www.freelancer.com/projects/web-development/Contractor-Portfolio-Website-Development",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "r2-remodeling-nj-painting",
@@ -3999,7 +4075,8 @@ export default [
   "open": false,
   "date": "2026-01",
   "url": "https://www.freelancer.com/projects/web-design/classic-tile-installer-website",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "r2-remodeling-leander-builder",
@@ -4076,7 +4153,8 @@ export default [
   "open": false,
   "date": "2025-07",
   "url": "https://www.freelancer.com/projects/web-development/General-Contractor-Website-Development.html",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "r2-remodeling-winnetka-construction",
@@ -4095,7 +4173,8 @@ export default [
   "open": false,
   "date": "2026-10",
   "url": "https://www.br.freelancer.com/projects/web-design/Construction-Website-Modernization",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "r2-remodeling-crc-builders",
@@ -4134,7 +4213,8 @@ export default [
   "open": false,
   "date": "2025-07",
   "url": "https://www.freelancer.com/projects/web-design/Electronics-Repair-Website-Development.html",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "roofing-veterans-choice-central-florida",
@@ -4173,7 +4253,8 @@ export default [
   "open": false,
   "date": "2024-08-05",
   "url": "https://forum.squarespace.com/topic/318186-i-just-recently-launched-my-companys-site-open-to-feedback-on-what-to-change-or-how-to-upgrade-features-of-the-site/",
-  "checked": "December 30, 2026"
+  "checked": "December 30, 2026",
+  "other": true
  },
  {
   "id": "plumbing-solo-massachusetts-forum",
@@ -4214,7 +4295,8 @@ export default [
   "url": "https://support.google.com/business/thread/482111424?hl=en",
   "checked": "December 31, 2026",
   "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with suspected fake Google reviews. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
-  "note": "This is only about reviews, so ranking or SEO may be the better offer."
+  "note": "This is only about reviews, so ranking or SEO may be the better offer.",
+  "other": true
  },
  {
   "id": "google-millennium-trenz-denver",
@@ -4234,7 +4316,8 @@ export default [
   "date": "2026-12-01",
   "url": "https://support.google.com/business/thread/479823887?hl=en",
   "checked": "December 31, 2026",
-  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with a stuck edit on your Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with a stuck edit on your Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "other": true
  },
  {
   "id": "google-sonan-tech-oak-ridge",
@@ -4254,7 +4337,8 @@ export default [
   "date": "2026-10-23",
   "url": "https://support.google.com/business/thread/474283581?hl=en",
   "checked": "December 31, 2026",
-  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with verifying your new shop on Google. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with verifying your new shop on Google. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "other": true
  },
  {
   "id": "google-irepair-mission",
@@ -4275,7 +4359,8 @@ export default [
   "url": "https://support.google.com/business/thread/466331867?hl=en",
   "checked": "December 31, 2026",
   "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with suspicious 1-star Google reviews. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
-  "note": "This is only about reviews, so ranking or SEO may be the better offer."
+  "note": "This is only about reviews, so ranking or SEO may be the better offer.",
+  "other": true
  },
  {
   "id": "google-techy-tulsa",
@@ -4296,7 +4381,8 @@ export default [
   "url": "https://support.google.com/business/thread/465023991?hl=en",
   "checked": "December 31, 2026",
   "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with a suspected fake Google review. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
-  "note": "Techy lists three stores in Tulsa and the post does not say which one. This number is the one inside Walmart on South Memorial Drive. This is only about reviews, so ranking or SEO may be the better offer."
+  "note": "Techy lists three stores in Tulsa and the post does not say which one. This number is the one inside Walmart on South Memorial Drive. This is only about reviews, so ranking or SEO may be the better offer.",
+  "other": true
  },
  {
   "id": "google-tech-in-trouble",
@@ -4317,7 +4403,8 @@ export default [
   "url": "https://support.google.com/business/thread/461654040?hl=en",
   "checked": "December 31, 2026",
   "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with a suspected fake Google review. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
-  "note": "The area is worked out from the post, so confirm where they are. This is only about reviews, so ranking or SEO may be the better offer."
+  "note": "The area is worked out from the post, so confirm where they are. This is only about reviews, so ranking or SEO may be the better offer.",
+  "other": true
  },
  {
   "id": "google-laptopmd-new-york",
@@ -4338,7 +4425,8 @@ export default [
   "url": "https://support.google.com/business/thread/457935617?hl=en",
   "checked": "December 31, 2026",
   "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your hidden Google reviews. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
-  "note": "This is only about reviews, so ranking or SEO may be the better offer."
+  "note": "This is only about reviews, so ranking or SEO may be the better offer.",
+  "other": true
  },
  {
   "id": "google-trueonefix-tampa",
@@ -4359,7 +4447,8 @@ export default [
   "url": "https://support.google.com/business/thread/455649568?hl=en",
   "checked": "December 31, 2026",
   "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with suspected fake Google reviews. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
-  "note": "This is only about reviews, so ranking or SEO may be the better offer."
+  "note": "This is only about reviews, so ranking or SEO may be the better offer.",
+  "other": true
  },
  {
   "id": "google-ironwood-pcs-raleigh",
@@ -4380,7 +4469,8 @@ export default [
   "url": "https://support.google.com/business/thread/455711418?hl=en",
   "checked": "December 31, 2026",
   "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with a stuck Google review appeal. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
-  "note": "The area is worked out from the post, so confirm where they are. This is only about reviews, so ranking or SEO may be the better offer."
+  "note": "The area is worked out from the post, so confirm where they are. This is only about reviews, so ranking or SEO may be the better offer.",
+  "other": true
  },
  {
   "id": "google-bradenton-pc-repair",
@@ -4401,7 +4491,8 @@ export default [
   "url": "https://support.google.com/business/thread/453619125?hl=en",
   "checked": "December 31, 2026",
   "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with missing replies on your Google reviews. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
-  "note": "This is only about reviews, so ranking or SEO may be the better offer."
+  "note": "This is only about reviews, so ranking or SEO may be the better offer.",
+  "other": true
  },
  {
   "id": "google-onsite-louisville",
@@ -4442,7 +4533,8 @@ export default [
   "date": "2026-05-29",
   "url": "https://support.google.com/business/thread/437578331?hl=en",
   "checked": "December 31, 2026",
-  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "other": true
  },
  {
   "id": "google-rapid-repair-bellevue",
@@ -4462,7 +4554,8 @@ export default [
   "date": "2026-02-07",
   "url": "https://support.google.com/business/thread/408242824?hl=en",
   "checked": "December 31, 2026",
-  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "other": true
  },
  {
   "id": "google-fenns-eau-claire",
@@ -4482,7 +4575,8 @@ export default [
   "date": "2026-01-22",
   "url": "https://support.google.com/business/thread/404011527?hl=en",
   "checked": "December 31, 2026",
-  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "other": true
  },
  {
   "id": "google-pasco-pc-fix",
@@ -4502,7 +4596,8 @@ export default [
   "date": "2026-01-02",
   "url": "https://support.google.com/business/thread/399208694?hl=en",
   "checked": "December 31, 2026",
-  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your disabled Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your disabled Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "other": true
  },
  {
   "id": "google-computer-repair-auburn-wa",
@@ -4522,7 +4617,8 @@ export default [
   "date": "2025-11-29",
   "url": "https://support.google.com/business/thread/391037245?hl=en",
   "checked": "December 31, 2026",
-  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "other": true
  },
  {
   "id": "google-phone-repair-houston",
@@ -4543,7 +4639,8 @@ export default [
   "url": "https://support.google.com/business/thread/351368997?hl=en",
   "checked": "December 31, 2026",
   "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
-  "note": "Their profile was reported live again, so ask how it is doing now."
+  "note": "Their profile was reported live again, so ask how it is doing now.",
+  "other": true
  },
  {
   "id": "google-smart-fix-elgin",
@@ -4563,7 +4660,8 @@ export default [
   "date": "2025-03-15",
   "url": "https://support.google.com/business/thread/331180197?hl=en",
   "checked": "December 31, 2026",
-  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with verifying your Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with verifying your Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "other": true
  },
  {
   "id": "google-bdj-las-vegas",
@@ -4583,7 +4681,8 @@ export default [
   "date": "2024-11-12",
   "url": "https://support.google.com/business/thread/307430518?hl=en",
   "checked": "December 31, 2026",
-  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?"
+  "opener": "Hi, we saw your post on Google's Business Profile forum asking for help with your suspended Google Business Profile. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
+  "other": true
  },
  {
   "id": "google-cpr-mason-city",
@@ -4626,7 +4725,8 @@ export default [
   "url": "https://www.technibble.com/forums/threads/website-critique.91455/",
   "checked": "December 31, 2026",
   "opener": "Hi, we saw your post on the Technibble forum asking for feedback on your website. We help repair stores with their Google Business Profile and SEO. Are you still looking?",
-  "note": "Dallas here is the city in Georgia. They also sell web design themselves, so lead with Business Profile and SEO."
+  "note": "Dallas here is the city in Georgia. They also sell web design themselves, so lead with Business Profile and SEO.",
+  "other": true
  },
  {
   "id": "r4-new-jersey-computer-repair-leads",

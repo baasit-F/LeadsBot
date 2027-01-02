@@ -15,7 +15,13 @@
   const $ = (s, r = document) => r.querySelector(s);
   const main = $("#main");
   let leads = [], stages = {}, counts = {}, loaded = false, tab = "notes";
-  const filter = { q: "", stage: "", kind: "", sort: "first", phone: false, open: false };
+  // The name on this phone. It goes on call notes and on the count of calls.
+  const memory = {
+    get: (k) => { try { return localStorage.getItem(k) || ""; } catch { return ""; } },
+    set: (k, v) => { try { localStorage.setItem(k, v); } catch {} },
+  };
+  let who = memory.get("leadsbot-person");
+  const filter = { q: "", stage: "", kind: "", sort: "first", phone: false, open: false, other: false };
 
   const el = (tag, props = {}, ...kids) => {
     const n = document.createElement(tag);
@@ -38,11 +44,37 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => t.classList.remove("on"), 3500);
   };
-  const api = async (path, method = "GET", body) => {
-    const r = await fetch("/api/leads" + path, { method, headers: body ? { "content-type": "application/json" } : {}, body: body && JSON.stringify(body) });
+  const send = async (path, method = "GET", body, keepalive = false) => {
+    const r = await fetch("/api/" + path, { method, keepalive, headers: body ? { "content-type": "application/json" } : {}, body: body && JSON.stringify(body) });
     const d = await r.json().catch(() => ({}));
-    if (!r.ok) throw new Error(d.error || "The site did not answer. Please try again.");
+    if (!r.ok) throw Object.assign(new Error(d.error || "The site did not answer. Please try again."), { status: r.status });
     return d;
+  };
+  const api = (path, method, body) => send("leads" + path, method, body);
+
+  // Each tap on a Call button is kept on the phone until the site has saved it,
+  // because the phone may leave the page or lose signal when the dialer opens.
+  const waiting = () => { try { const q = JSON.parse(memory.get("leadsbot-calls") || "[]"); return Array.isArray(q) ? q : []; } catch { return []; } };
+  const keep = (q) => memory.set("leadsbot-calls", JSON.stringify(q.slice(-200)));
+  const sending = new Set();
+  const sendCall = async (call) => {
+    if (sending.has(call.key)) return;
+    sending.add(call.key);
+    let done = true;
+    try { await send("calls", "POST", call, true); } catch (e) { done = e.status >= 400 && e.status < 500 && e.status !== 429; }
+    if (done) keep(waiting().filter((c) => c.key !== call.key));
+    sending.delete(call.key);
+  };
+  const sendCalls = () => waiting().forEach(sendCall);
+  const lastTap = {};
+  const countCall = (l) => {
+    const at = Date.now();
+    // A second tap on the same lead within a minute is the same call.
+    if (at - (lastTap[l.id] || 0) < 6e4) return;
+    lastTap[l.id] = at;
+    const call = { key: Math.random().toString(36).slice(2, 12).padEnd(4, "0"), name: who, lead: l.id, at };
+    keep([...waiting(), call]);
+    sendCall(call);
   };
   // US numbers become +1 links, which every phone dialer understands.
   const dial = (p) => {
@@ -66,11 +98,14 @@
   // Owners asking for the service itself come before companies hiring for a marketing job.
   const hiring = (l) => !!l.role;
   const newest = (a, b) => String(b.date).localeCompare(String(a.date));
+  // The list holds businesses that want SEO or more leads. Anything else stays one tap away,
+  // and a lead that the team is already working never drops off the list.
+  const listed = (l) => filter.other || !l.other || stageOf(l) !== "New" || counts[l.id] > 0;
   const SORTS = {
     first: (a, b) => !!dial(b.phone) - !!dial(a.phone) || hiring(a) - hiring(b) || !!b.open - !!a.open || newest(a, b),
     newest,
   };
-  const callLink = (l) => (dial(l.phone) ? el("a", { class: "call", href: dial(l.phone), "aria-label": `Call ${l.title} at ${l.phone}` }, "Call " + l.phone) : null);
+  const callLink = (l) => (dial(l.phone) ? el("a", { class: "call", href: dial(l.phone), onclick: () => countCall(l), "aria-label": `Call ${l.title} at ${l.phone}` }, "Call " + l.phone) : null);
 
   function stagePicker(l) {
     const s = el("select", { "aria-label": "Stage for " + l.title, onchange: async () => {
@@ -85,8 +120,8 @@
   function drawNav(current) {
     const link = (href, name, n, on) => el("a", { href, "data-link": true, "aria-current": on ? "page" : false }, name, el("span", {}, String(n)));
     $("#trades").replaceChildren(
-      link("/", "Ready to call", leads.filter((l) => dial(l.phone)).length, current === ""),
-      ...TRADES.map((t) => link("/" + t.id, t.name, leads.filter((l) => l.trade === t.id).length, current === t.id)));
+      link("/", "Ready to call", leads.filter((l) => listed(l) && dial(l.phone)).length, current === ""),
+      ...TRADES.map((t) => link("/" + t.id, t.name, leads.filter((l) => listed(l) && l.trade === t.id).length, current === t.id)));
     const on = $("#trades [aria-current]");
     if (on) $("#trades").scrollLeft = Math.max(0, on.offsetLeft - $("#trades").clientWidth / 3);
   }
@@ -113,14 +148,14 @@
     const list = el("ul", { class: "list" }), count = el("p", { class: "quiet", role: "status" });
     const fill = () => {
       const q = filter.q.toLowerCase();
-      const rows = leads.filter((l) => (t ? l.trade === trade : dial(l.phone)) && (!filter.stage || stageOf(l) === filter.stage) && (!t || !filter.phone || dial(l.phone)) && (!filter.open || l.open) && (!filter.kind || (filter.kind === "hiring") === hiring(l)) && (!q || [l.title, l.ask, (l.needs || []).join(" ")].join(" ").toLowerCase().includes(q))).sort(SORTS[filter.sort]);
+      const rows = leads.filter((l) => listed(l) && (t ? l.trade === trade : dial(l.phone)) && (!filter.stage || stageOf(l) === filter.stage) && (!t || !filter.phone || dial(l.phone)) && (!filter.open || l.open) && (!filter.kind || (filter.kind === "hiring") === hiring(l)) && (!q || [l.title, l.ask, (l.needs || []).join(" ")].join(" ").toLowerCase().includes(q))).sort(SORTS[filter.sort]);
       list.replaceChildren(...rows.map(row));
       count.textContent = rows.length === 1 ? "1 lead" : rows.length + " leads";
     };
     const search = el("input", { type: "search", placeholder: "Search by name, place or service", "aria-label": "Search leads", oninput: () => { filter.q = search.value; fill(); } });
     search.value = filter.q;
-    const pick = (key, label, options) => {
-      const s = el("select", { "aria-label": label, onchange: () => { filter[key] = s.value; fill(); } }, options.map(([v, words]) => el("option", { value: v, selected: v === filter[key] }, words)));
+    const pick = (key, label, options, then) => {
+      const s = el("select", { "aria-label": label, onchange: () => { filter[key] = s.value; fill(); then?.(); } }, options.map(([v, words]) => el("option", { value: v, selected: v === (filter[key] || "") }, words)));
       return s;
     };
     const toggle = (key, words) => {
@@ -131,12 +166,13 @@
       pick("sort", "Sort leads", [["first", "Call first"], ["newest", "Newest first"]]),
       pick("kind", "Asking or hiring", [["", "All kinds"], ["asking", "Asking only"], ["hiring", "Hiring only"]]),
       pick("stage", "Show one stage", [["", "All stages"], ...STAGES.map((x) => [x, x])]),
+      pick("other", "Which leads", [["", "SEO and leads"], ["1", "All requests"]], () => drawNav(trade)),
       toggle("open", "Still open"),
       t && toggle("phone", "With a number"));
     main.replaceChildren(...[
       el("h1", {}, t ? t.name : "Ready to call"),
       t ? el("div", { class: "rule" + (t.no ? " no" : "") }, el("b", {}, t.rule[0]), t.rule[1] + " ", out(t.url, "Google's page"))
-        : el("p", { class: "quiet", style: "margin-top:8px;max-width:62ch" }, "Every lead with a published business number, from all industries. Pick an industry above to see the rest."),
+        : el("p", { class: "quiet", style: "margin-top:8px;max-width:62ch" }, "Businesses that want SEO or more leads and publish a number, from all industries. Pick an industry above to see the rest."),
       el("div", { class: "tools" }, search, controls), count, el("div", { style: "height:8px" }), list].filter(Boolean));
     fill();
   }
@@ -169,8 +205,6 @@
     };
     const calls = async () => {
       const box = el("textarea", { rows: 3, maxlength: 4000 });
-      const by = el("input", { maxlength: 40, autocomplete: "name" });
-      try { by.value = localStorage.getItem("leadsbot-name") || ""; } catch {}
       const save = el("button", { class: "btn main", type: "submit" }, "Save note");
       const list = el("div", {}, el("p", { class: "quiet" }, "Loading call notes…"));
       const load = async () => {
@@ -193,12 +227,11 @@
         if (!box.value.trim()) return box.focus();
         save.disabled = true;
         try {
-          await api(`/${l.id}/notes`, "POST", { text: box.value, by: by.value });
-          try { localStorage.setItem("leadsbot-name", by.value); } catch {}
+          await api(`/${l.id}/notes`, "POST", { text: box.value, by: who });
           box.value = ""; toast("Note saved."); await load();
         } catch (err) { toast(err.message); }
         save.disabled = false;
-      } }, el("label", {}, "What happened on the call", box), el("label", {}, "Your name", by), save);
+      } }, el("label", {}, "What happened on the call", box), el("p", { class: "quiet" }, "Saved as " + who), save);
       panel.replaceChildren(form, list);
       load();
     };
@@ -215,8 +248,53 @@
     show();
   }
 
+  // The first page: nobody sees the leads until there is a name.
+  function drawGate() {
+    document.title = "Your name · LeadsBot";
+    $("#trades").hidden = $("#addBtn").hidden = $("#whoBtn").hidden = true;
+    const box = el("input", { name: "name", required: true, maxlength: 40, autocomplete: "name", autocapitalize: "words" });
+    box.value = who ? "" : memory.get("leadsbot-name");
+    const start = el("button", { class: "btn main", type: "submit" }, "Open the leads");
+    const enter = async (name) => {
+      start.disabled = true;
+      try {
+        who = (await send("people", "POST", { name })).name;
+        memory.set("leadsbot-person", who);
+        open();
+      } catch (e) { toast(e.message); start.disabled = false; }
+    };
+    const names = el("div", { class: "names" });
+    const known = el("div", { hidden: true }, el("p", { class: "quiet", style: "margin-bottom:8px" }, "Been here before? Tap your name."), names);
+    main.replaceChildren(el("div", { class: "gate" },
+      el("div", {}, el("h1", {}, "Who is calling?"),
+        el("p", { class: "quiet", style: "margin-top:8px" }, "Your name goes on your call notes and on the count of calls you make.")),
+      known,
+      el("form", { onsubmit: (e) => { e.preventDefault(); if (box.value.trim()) enter(box.value); else box.focus(); } },
+        el("label", {}, "Your name", box),
+        el("p", { class: "quiet" }, "If someone else has the same name, add your last initial."),
+        start,
+        who && el("button", { class: "btn", type: "button", onclick: () => open() }, "Stay as " + who))));
+    send("people").then((list) => {
+      names.replaceChildren(...list.map((p) => el("button", { class: "btn", type: "button", onclick: () => enter(p.name) }, p.name)));
+      known.hidden = !list.length;
+    }).catch(() => {});
+  }
+  let gate = false;
+  function open() {
+    gate = !who;
+    if (gate) return drawGate();
+    $("#trades").hidden = $("#addBtn").hidden = $("#whoBtn").hidden = false;
+    $("#whoBtn").textContent = who;
+    $("#whoBtn").setAttribute("aria-label", `Calling as ${who}. Change name`);
+    sendCalls();
+    if (loaded) return route();
+    main.replaceChildren(el("p", { class: "quiet pad" }, "Loading leads…"));
+    load(true);
+  }
+  $("#whoBtn").onclick = () => { gate = true; drawGate(); scrollTo(0, 0); };
+
   function route() {
-    if (!loaded) return;
+    if (!loaded || gate) return;
     const [trade = "", id] = location.pathname.split("/").filter(Boolean);
     const lead = id && leads.find((l) => l.id === id);
     const known = TRADES.some((t) => t.id === trade) ? trade : "";
@@ -246,8 +324,9 @@
       if (first) main.replaceChildren(el("p", {}, "The leads did not load. "), el("button", { class: "btn", type: "button", onclick: () => load(true) }, "Try again"));
     }
   }
-  setInterval(() => document.hidden || load(false), 30000);
-  document.addEventListener("visibilitychange", () => document.hidden || !loaded || load(false));
+  setInterval(() => document.hidden || gate || load(false), 30000);
+  document.addEventListener("visibilitychange", () => { if (document.hidden || gate) return; sendCalls(); if (loaded) load(false); });
+  addEventListener("online", sendCalls);
 
   const dlg = $("#addDialog"), form = $("#addForm");
   $("#addTrade").append(...TRADES.map((t) => el("option", { value: t.id }, t.name)));
@@ -264,5 +343,5 @@
     } catch (err) { toast(err.message); }
     b.disabled = false;
   };
-  load(true);
+  open();
 })();
